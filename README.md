@@ -11,6 +11,48 @@ names and descriptive sentences in English, German, Spanish, and Farsi and with 
 the prompt language changes the contours of organs at risk on CT, classifies the failures, and evaluates three ways to
 handle them: translation to English, a cross-lingual consistency check, and LoRA fine-tuning.
 
+![Graphical abstract. Zero-shot Dice of the rectum with its English, German, Spanish, and Farsi name, and the three failure types with their remedies](figures/graphical_abstract.png)
+
+## Main findings
+
+The plots below are taken from the article and its supplement. They are drawn from aggregate numbers only, which are
+provided in `results/figure_data/`.
+
+**1. Accuracy depends on the prompt language, and the losses sit in single terms.** In the institutional head and neck
+cohort, Farsi organ names lost 0.28 Dice against the English names, German names 0.08, and Spanish names 0.02. Most
+organs changed little, whereas single terms failed completely, such as the German name *Mastdarm* for the rectum (Dice
+0.00 against 0.74 with the English name).
+
+![Change in Dice per organ at risk when it is prompted by its German, Spanish, or Farsi name instead of its English name, in the three cohorts](figures/language_effect_per_organ.png)
+
+*Fig. 2 of the article. Zero-shot change in Dice per organ at risk with the German (DE), Spanish (ES), or Farsi (FA)
+name instead of the English (EN) name. The grey column gives the Dice of the English name.*
+
+**2. Failed contours fall into three types.** A contour failed if its Dice was below 0.5. In a term collapse the
+English prompt succeeds for the same contour, in a convention mismatch the English prompt fails as well, and an
+out-of-range organ is one that the model does not segment reliably with any prompt. Term collapse caused half of the
+non-English failures in head and neck, and the English prompt corrected 69% of the failed Farsi names.
+
+![Share of failed contours per prompt set by failure type in head and neck and pelvis, and failed English-name contours per organ before and after LoRA fine-tuning](figures/failure_types.png)
+
+*Supplementary Fig. S3. (A, B) Failed contours per prompt set by failure type, with the share that the English prompt
+corrected in brackets. (C) Failed English-name contours per organ, zero-shot and after LoRA fine-tuning.*
+
+**3. A cross-lingual consistency check detects term collapse without reference contours.** The check compares the
+contour of a non-English prompt with the contour of the English prompt for the same structure. It identified failed
+Farsi, German, and Spanish names with an area under the curve of 0.86, 0.92, and 0.93. Replacing the flagged contours
+by the English contour lowered the share of failed Farsi-name contours from 55% to 22%. The check cannot see a failure
+that the English prompt shares, which is why it did not beat the organ-level baseline for Spanish names.
+
+![Receiver operating characteristic curves of the cross-lingual consistency check for four prompt sets, and mean Dice after fallback to the English contour](figures/failure_detection_clcc.png)
+
+*Fig. 4 of the article. (A) Detection of failed contours by the consistency check (solid) and by a baseline that knows
+only the organ (dashed), with the areas under the curve. (B) Mean Dice when the contours scoring above a threshold are
+replaced by the English contour.*
+
+LoRA fine-tuning on English and German names raised accuracy in the cohort it was trained on, but outside that cohort
+the fine-tuned non-English prompts scored below translation to English for 11 of 14 prompt sets.
+
 ## What is in this repository
 
 | Path | Content |
@@ -19,13 +61,14 @@ handle them: translation to English, a cross-lingual consistency check, and LoRA
 | `exp_ft/` | Inference, LoRA fine-tuning, evaluation, and statistical analysis (`exp_ft.py` and the `ft_*.py` modules), the run script `run_ft_cv.sh`, and tests |
 | `adapter_configuration.json` | The LoRA configuration and the five adapters that were used, read from `exp_ft/ft_config.py` and the training summary |
 | `results/` | Aggregate result tables, without any patient-level value |
+| `figures/` | The plots shown above |
 | `verify_reported_numbers.py` | Recomputes reported numbers from the tables in `results/` |
 | `verification_report.txt` | Output of that script |
 
 ## Data
 
 The two institutional cohorts are confidential clinical data and cannot be shared. For this reason the repository holds
-no images, no contours, and no per-patient or per-contour results. HaN-Seg is publicly available (Podobnik et al., Medical Physics 2023). The adapter weights are not included.
+no CT images, no contours, and no per-patient or per-contour results. HaN-Seg is publicly available (Podobnik et al., Medical Physics 2023). The adapter weights are not included.
 
 ## Checking the reported numbers
 
@@ -55,7 +98,7 @@ reviewing clinician preferred and 14 with a Latin form (`action` is `TEST (optio
 |---|---|
 | `results/primary/` | Zero-shot and fine-tuned results of the three cohorts per prompt set (`delta_by_set_*`), per organ (`per_oar_*`), surface metrics (`surface_by_set_*`), language gaps (`primary_gap`, `language_gap_*`), consistency check (`selfcheck*`), retention (`retention`), comparison with translation in the training cohort (`translate_comparator`), training runs, seeds, and learning curve |
 | `results/sensitivity/` | Sensitivity analysis: one line per alternative, cohort, and model, the complete prompt sets, and the reproduction check |
-| `results/pelvic_benchmark/` | Pelvic zero-shot results of the first inference pipeline, including majority votes over languages |
+| `results/pelvic_benchmark/` | Pelvic zero-shot results of the second inference pipeline (one prompt per forward pass, Supplementary Section S4), including majority votes over languages |
 | `results/figure_data/` | The numbers behind the figures and behind the table on fine-tuning against translation |
 
 Names used in code and tables: `zs` is zero-shot and `ft` is LoRA fine-tuned. `tum`, `hanseg`, and `tum_pelvis` are
@@ -81,8 +124,8 @@ bash exp_ft/run_ft_cv.sh all                # splits, preprocessing, learning ra
 The stages can also be run one by one (`splits prepare lr train seeds curve eval-tum eval-ext eval-pelvis analyse`).
 `analyse-dedup` repeats the analysis without scans that are in a cohort twice, and `sens` and `sens-compare` run the
 sensitivity analysis. The header of `run_ft_cv.sh` lists the environment variables for data and result folders. The
-stage `benchmark` and the option `--embedding-cache` refer to the first inference pipeline of the study, which is not
-part of this repository.
+stage `benchmark` and the option `--embedding-cache` refer to the second inference pipeline of the study (one prompt per
+forward pass, Supplementary Section S4), which is not part of this repository.
 
 `exp_ft/make_translate_table.py` extends the comparison of fine-tuning with translation to English to all three
 cohorts. It needs the per-contour tables that `exp_ft.py analyse` writes.
@@ -101,13 +144,14 @@ preprocessing, training, and inference need both.
 
 ## Not included
 
-- Images, contours, per-contour result tables, and adapter weights (see Data)
-- The first inference pipeline, which produced the pelvic majority votes
-- The scripts that draw the figures of the article
+- CT images, contours, per-contour result tables, and adapter weights (see Data)
+- The second inference pipeline, which produced the pelvic majority votes
+- The scripts that draw the figures of the article, and the figures that show CT images
 
 ## Licence
 
-This repository is released under the Apache License, Version 2.0 (see `LICENSE`).
+Code, prompts, and result tables are released under the Apache License, Version 2.0 (see `LICENSE`). The plots in
+`figures/` are part of the submitted article. They are shown here for information and are not covered by this licence.
 
 ## Contact
 
