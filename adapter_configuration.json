@@ -1,0 +1,194 @@
+{
+  "base_model": {
+    "name": "VoxTell",
+    "package_version": "0.1.2",
+    "checkpoint": "v1.1",
+    "huggingface_revision": "4e3afba",
+    "text_encoder": "Qwen3-Embedding-4B (frozen)"
+  },
+  "lora": {
+    "modules": [
+      "prompt_decoder"
+    ],
+    "pd_targets": [
+      "attn",
+      "mlp",
+      "proj"
+    ],
+    "attn_proj": "qkvo",
+    "pd_layers": "all",
+    "rank": 16,
+    "alpha": 32.0,
+    "trainable_parameters": 3487232,
+    "note": "Low-rank adapters on the prompt decoder (cross-attention q, k, v, o and feed-forward layers of all layers) and on the projection layers. Text encoder, image encoder and image decoder are frozen. B is initialised to zero, so that step 0 equals VoxTell. No LoRA dropout."
+  },
+  "training": {
+    "iterations": 10000,
+    "batch_size": 2,
+    "accumulate": 1,
+    "lr": 0.0001,
+    "lr_candidates": [
+      0.0001,
+      0.0005,
+      0.001
+    ],
+    "warmup": 500,
+    "schedule": "cosine",
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "n_pos": 2,
+    "n_neg": 1,
+    "fg_prob": 0.85,
+    "val_every": 500,
+    "n_val_patches": 48,
+    "log_every": 50,
+    "deep_supervision": true,
+    "amp": "auto",
+    "grad_checkpoint": true,
+    "workers": 4,
+    "lr_note": "The design fixed 5e-4 and allowed a check of 1e-4, 5e-4 and 1e-3 on the inner validation set of fold 0. 1e-4 was chosen and used for all folds (results/primary/lr_sanity.csv)."
+  },
+  "augmentation": {
+    "p_rotation": 0.2,
+    "rotation_deg": [
+      15.0,
+      5.0,
+      5.0
+    ],
+    "p_scaling": 0.2,
+    "scaling": [
+      0.85,
+      1.15
+    ],
+    "p_noise": 0.1,
+    "noise_variance": [
+      0.0,
+      0.1
+    ],
+    "p_blur": 0.2,
+    "blur_sigma": [
+      0.5,
+      1.0
+    ],
+    "p_brightness": 0.15,
+    "brightness": [
+      0.75,
+      1.25
+    ],
+    "p_contrast": 0.15,
+    "contrast": [
+      0.75,
+      1.25
+    ],
+    "p_lowres": 0.25,
+    "lowres_scale": [
+      0.5,
+      1.0
+    ],
+    "p_gamma_invert": 0.1,
+    "p_gamma": 0.3,
+    "gamma": [
+      0.7,
+      1.5
+    ]
+  },
+  "split": {
+    "n_folds": 5,
+    "split_seed": 0,
+    "val_frac": 0.1,
+    "min_val": 2
+  },
+  "training_prompts": {
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "levels": [
+      "C2"
+    ],
+    "negative_prompts": {
+      "EN": [
+        "liver",
+        "spleen",
+        "left kidney",
+        "right kidney",
+        "pancreas",
+        "gallbladder"
+      ],
+      "DE": [
+        "Leber",
+        "Milz",
+        "linke Niere",
+        "rechte Niere",
+        "Bauchspeicheldrüse",
+        "Gallenblase"
+      ]
+    }
+  },
+  "evaluation_prompt_sets": [
+    "EN_C2",
+    "EN_C3",
+    "DE_C2",
+    "DE_C3",
+    "ES_C2",
+    "ES_C3",
+    "FA_C2",
+    "FA_C3",
+    "TG263"
+  ],
+  "analysis": {
+    "fail_dice": 0.5,
+    "n_boot": 5000,
+    "ci": 0.95,
+    "noninferiority_margin": 0.02,
+    "reference_language": "EN"
+  },
+  "main_adapters": [
+    {
+      "run": "fold0_seed0_lr0.0001",
+      "fold": 0,
+      "seed": 0,
+      "n_train": 228,
+      "best_iteration": 3000,
+      "inner_validation_dice_before": 0.508,
+      "inner_validation_dice_best": 0.6794
+    },
+    {
+      "run": "fold1_seed0_lr0.0001",
+      "fold": 1,
+      "seed": 0,
+      "n_train": 228,
+      "best_iteration": 6000,
+      "inner_validation_dice_before": 0.3481,
+      "inner_validation_dice_best": 0.6567
+    },
+    {
+      "run": "fold2_seed0_lr0.0001",
+      "fold": 2,
+      "seed": 0,
+      "n_train": 229,
+      "best_iteration": 7000,
+      "inner_validation_dice_before": 0.3783,
+      "inner_validation_dice_best": 0.5418
+    },
+    {
+      "run": "fold3_seed0_lr0.0001",
+      "fold": 3,
+      "seed": 0,
+      "n_train": 229,
+      "best_iteration": 7500,
+      "inner_validation_dice_before": 0.415,
+      "inner_validation_dice_best": 0.5493
+    },
+    {
+      "run": "fold4_seed0_lr0.0001",
+      "fold": 4,
+      "seed": 0,
+      "n_train": 229,
+      "best_iteration": 9000,
+      "inner_validation_dice_before": 0.542,
+      "inner_validation_dice_best": 0.6802
+    }
+  ],
+  "source": "exp_ft/ft_config.py (design) and results/primary/training_summary.csv (runs). The adapter weights are not part of this repository."
+}

@@ -1,0 +1,53 @@
+{
+ "name": "English prompts, pelvis (C2 = organ name, C3 = descriptive sentence)",
+ "code": "EN",
+ "language": "English",
+ "levels": [
+  "C2",
+  "C3"
+ ],
+ "reference_level": "C2",
+ "union_levels": [],
+ "level_description": {
+  "C2": "canonical anatomical name",
+  "C3": "full descriptive sentence"
+ },
+ "prompts": {
+  "Bladder": {
+   "C2": "urinary bladder",
+   "C3": "Segment the urinary bladder, the hollow muscular organ that stores urine, lying in the anterior pelvis behind the pubic symphysis."
+  },
+  "Rectum": {
+   "C2": "rectum",
+   "C3": "Segment the rectum, the last part of the large intestine, running from the sigmoid colon to the anal canal in front of the sacrum."
+  },
+  "Femur_Head_L": {
+   "C2": "left femoral head",
+   "C3": "Segment the left femoral head, the rounded upper end of the left femur that sits in the left acetabulum."
+  },
+  "Femur_Head_R": {
+   "C2": "right femoral head",
+   "C3": "Segment the right femoral head, the rounded upper end of the right femur that sits in the right acetabulum."
+  },
+  "PenileBulb": {
+   "C2": "penile bulb",
+   "C3": "Segment the penile bulb, the expanded posterior end of the corpus spongiosum at the root of the penis, lying in the midline just below the pelvic floor."
+  },
+  "Colon_Sigmoid": {
+   "C2": "sigmoid colon",
+   "C3": "Segment the sigmoid colon, the S-shaped part of the large intestine that lies mainly in the pelvis, between the descending colon and the rectum."
+  },
+  "BowelBag": {
+   "C2": "bowel bag",
+   "C3": "Segment the bowel bag, the space in the lower abdomen and pelvis that contains the small and large bowel loops together with the fat between them."
+  },
+  "Kidney_L": {
+   "C2": "left kidney",
+   "C3": "Segment the left kidney, the organ that filters the blood and produces urine, lying against the posterior abdominal wall to the left of the spine."
+  },
+  "Kidney_R": {
+   "C2": "right kidney",
+   "C3": "Segment the right kidney, the organ that filters the blood and produces urine, lying against the posterior abdominal wall to the right of the spine."
+  }
+ }
+}

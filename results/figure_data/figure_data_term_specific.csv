@@ -1,0 +1,38 @@
+panel,cohort,organ,patients,EN_dice,DE_minus_EN,ES_minus_EN,FA_minus_EN
+A,TUM head and neck,Bone_Mandible,310,0.8040,-0.0004,+0.0025,-0.1119
+A,TUM head and neck,Brainstem,314,0.8293,-0.0052,-0.0118,-0.0456
+A,TUM head and neck,Cavity_Oral,13,0.8001,-0.3338,-0.0408,-0.6532
+A,TUM head and neck,Cochlea_L,254,0.3533,-0.1536,-0.0420,-0.0111
+A,TUM head and neck,Cochlea_R,251,0.3059,+0.0060,-0.0995,-0.0317
+A,TUM head and neck,Glnd_Submand_L,213,0.7741,-0.0113,+0.0034,-0.7741
+A,TUM head and neck,Glnd_Submand_R,199,0.7551,-0.0380,+0.0016,-0.7551
+A,TUM head and neck,OpticChiasm,37,0.2811,-0.1254,-0.0146,-0.2811
+A,TUM head and neck,OpticNrv_L,296,0.6517,-0.0281,-0.0244,-0.0656
+A,TUM head and neck,OpticNrv_R,297,0.6376,-0.3498,-0.0065,-0.0476
+A,TUM head and neck,Parotid_L,307,0.8046,-0.1316,+0.0019,-0.5619
+A,TUM head and neck,Parotid_R,309,0.8171,-0.0667,-0.0003,-0.3099
+A,TUM head and neck,Pituitary,80,0.5792,-0.0752,-0.0159,-0.0139
+A,TUM head and neck,SpinalCord,245,0.7805,-0.0124,-0.0015,-0.7803
+B,HaN-Seg,Bone_Mandible,42,0.9173,+0.0044,+0.0109,-0.2659
+B,HaN-Seg,Brainstem,42,0.8290,+0.0000,-0.0149,-0.0364
+B,HaN-Seg,Cavity_Oral,42,0.8558,-0.3557,+0.0109,-0.7295
+B,HaN-Seg,Cochlea_L,42,0.6914,-0.1971,-0.1054,-0.2217
+B,HaN-Seg,Cochlea_R,42,0.6504,-0.0384,-0.1918,-0.1579
+B,HaN-Seg,Glnd_Submand_L,42,0.8510,-0.0001,+0.0016,-0.8510
+B,HaN-Seg,Glnd_Submand_R,42,0.8501,-0.0029,+0.0021,-0.8501
+B,HaN-Seg,OpticChiasm,41,0.4635,-0.3524,-0.0247,-0.4635
+B,HaN-Seg,OpticNrv_L,42,0.6615,-0.0284,-0.0082,-0.0129
+B,HaN-Seg,OpticNrv_R,42,0.6755,-0.5478,-0.0041,-0.0201
+B,HaN-Seg,Parotid_L,42,0.8419,-0.2439,-0.0068,-0.7672
+B,HaN-Seg,Parotid_R,42,0.8410,-0.0870,-0.0073,-0.3305
+B,HaN-Seg,Pituitary,42,0.7516,-0.0874,+0.0047,-0.0029
+B,HaN-Seg,SpinalCord,42,0.3712,+0.0339,+0.0007,-0.3712
+C,TUM pelvis,Bladder,320,0.9379,+0.0018,-0.0024,-0.0023
+C,TUM pelvis,Rectum,279,0.7385,-0.7385,-0.0145,-0.3367
+C,TUM pelvis,Kidney_L,27,0.8957,-0.0154,-0.0094,-0.0157
+C,TUM pelvis,Kidney_R,27,0.9079,-0.0129,-0.0063,-0.0172
+C,TUM pelvis,Femur_Head_L,296,0.4675,+0.0277,+0.0020,-0.4675
+C,TUM pelvis,Femur_Head_R,295,0.4773,+0.0314,-0.0058,-0.4773
+C,TUM pelvis,Colon_Sigmoid,314,0.1330,-0.0358,+0.1843,+0.0233
+C,TUM pelvis,BowelBag,310,0.0000,+0.0027,+0.0095,+0.0000
+C,TUM pelvis,PenileBulb,76,0.0000,+0.0000,+0.0000,+0.0000

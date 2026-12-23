@@ -1,0 +1,530 @@
+
+== Zero-shot accuracy and language effects, TUM head and neck and HaN-Seg
+OK       EN name Dice: paper 0.682 | data 0.68204
+OK       EN name failed %: paper 18.0 | data 17.952
+OK       sentence minus name, smallest drop (EN): paper -0.019 | data -0.01932
+OK       sentence minus name, largest drop (ES): paper -0.034 | data -0.03431
+OK       sentence minus name, Farsi: paper 0.082 | data 0.08175
+OK       prompts in total (14 + 9 OARs, nine prompt sets): paper 207 | data 207.00
+OK       EN name empty %: paper 0.2 | data 0.224
+OK       TUM EN_C2 Dice: paper 0.682 | data 0.68204
+OK       TUM EN_C3 Dice: paper 0.663 | data 0.66272
+OK       TUM DE_C2 Dice: paper 0.605 | data 0.60510
+OK       TUM DE_C3 Dice: paper 0.574 | data 0.57403
+OK       TUM ES_C2 Dice: paper 0.666 | data 0.66639
+OK       TUM ES_C3 Dice: paper 0.632 | data 0.63208
+OK       TUM FA_C2 Dice: paper 0.398 | data 0.39790
+OK       TUM FA_C3 Dice: paper 0.48 | data 0.47965
+OK       TUM TG263 Dice: paper 0.544 | data 0.54437
+OK       TUM EN_C2 failed %: paper 18.0 | data 17.952
+OK       TUM EN_C3 failed %: paper 20.5 | data 20.544
+OK       TUM DE_C2 failed %: paper 29.4 | data 29.440
+OK       TUM DE_C3 failed %: paper 35.4 | data 35.392
+OK       TUM ES_C2 failed %: paper 20.2 | data 20.192
+OK       TUM ES_C3 failed %: paper 26.0 | data 26.016
+OK       TUM FA_C2 failed %: paper 55.2 | data 55.232
+OK       TUM FA_C3 failed %: paper 44.3 | data 44.320
+OK       TUM TG263 failed %: paper 34.2 | data 34.240
+OK       TUM ES_C2 empty %: paper 0.2 | data 0.192
+OK       TUM DE_C2 empty %: paper 2.2 | data 2.240
+OK       TUM FA_C2 empty %: paper 22.4 | data 22.400
+OK       HaN-Seg EN_C2 Dice: paper 0.733 | data 0.73268
+OK       HaN-Seg EN_C3 Dice: paper 0.693 | data 0.69314
+OK       HaN-Seg DE_C2 Dice: paper 0.597 | data 0.59715
+OK       HaN-Seg DE_C3 Dice: paper 0.587 | data 0.58737
+OK       HaN-Seg ES_C2 Dice: paper 0.709 | data 0.70895
+OK       HaN-Seg ES_C3 Dice: paper 0.655 | data 0.65547
+OK       HaN-Seg FA_C2 Dice: paper 0.37 | data 0.36993
+OK       HaN-Seg FA_C3 Dice: paper 0.423 | data 0.42331
+OK       HaN-Seg TG263 Dice: paper 0.572 | data 0.57185
+OK       TUM DE_C2 NSD 2 mm: paper 0.591 | data 0.59107
+OK       TUM DE_C3 NSD 2 mm: paper 0.562 | data 0.56210
+OK       TUM ES_C2 NSD 2 mm: paper 0.669 | data 0.66853
+OK       TUM ES_C3 NSD 2 mm: paper 0.643 | data 0.64265
+OK       TUM FA_C2 NSD 2 mm: paper 0.414 | data 0.41359
+OK       TUM FA_C3 NSD 2 mm: paper 0.485 | data 0.48491
+OK       TUM TG263 NSD 2 mm: paper 0.567 | data 0.56697
+OK       TUM EN name Bone_Mandible: paper 0.804 | data 0.80396
+OK       TUM EN name Brainstem: paper 0.829 | data 0.82926
+OK       TUM EN name Parotid_L: paper 0.805 | data 0.80459
+OK       TUM EN name Parotid_R: paper 0.817 | data 0.81705
+OK       TUM EN name SpinalCord: paper 0.781 | data 0.78053
+OK       TUM EN name Cochlea_L: paper 0.353 | data 0.35328
+OK       TUM EN name Cochlea_R: paper 0.306 | data 0.30589
+OK       TUM EN name OpticChiasm: paper 0.281 | data 0.28109
+
+== Failure types
+OK       cochlea L EN-name change after adaptation: paper 0.19 | data 0.1894
+OK       cochlea R EN-name change after adaptation: paper 0.3 | data 0.2980
+
+== Pelvis, zero-shot over nine organs at risk
+OK       pelvis EN_C2 empty %: paper 17.9 | data 17.901
+OK       pelvis DE_C2 empty %: paper 24.1 | data 24.074
+OK       pelvis FA_C2 empty %: paper 45.2 | data 45.165
+OK       best ensemble vs English name: paper -0.008 | data -0.00780
+         best ensemble combination: EN+DE+ES
+OK       four-language vote vs English name (one combination found): paper 1 | data 1.00
+OK       four-language vote vs English name: paper -0.012 | data -0.01240
+
+== Cross-lingual consistency check
+         (self_check_policy groups: DE C2, DE C3, DE+ES+FA C2, DE+ES+FA C3, ES C2, ES C3, FA C2, FA C3)
+
+== LoRA fine-tuning, TUM head and neck
+OK       EN name Dice after: paper 0.731 | data 0.73119
+OK       EN name NSD 2 mm zero-shot: paper 0.689 | data 0.68896
+OK       FA name NSD 2 mm zero-shot: paper 0.414 | data 0.41359
+OK       EN name change NSD 2 mm: paper 0.074 | data 0.07354
+OK       EN name change NSD 2 mm CI lo: paper 0.067 | data 0.06716
+OK       EN name change NSD 2 mm CI hi: paper 0.08 | data 0.07992
+OK       TUM EN_C2 change: paper 0.049 | data 0.04915
+OK       TUM EN_C2 CI lo: paper 0.044 | data 0.04419
+OK       TUM EN_C2 CI hi: paper 0.054 | data 0.05393
+OK       TUM EN_C3 change: paper 0.058 | data 0.05782
+OK       TUM EN_C3 CI lo: paper 0.053 | data 0.05331
+OK       TUM EN_C3 CI hi: paper 0.062 | data 0.06238
+OK       TUM DE_C2 change: paper 0.127 | data 0.12692
+OK       TUM DE_C2 CI lo: paper 0.121 | data 0.12116
+OK       TUM DE_C2 CI hi: paper 0.133 | data 0.13281
+OK       TUM DE_C3 change: paper 0.138 | data 0.13843
+OK       TUM DE_C3 CI lo: paper 0.132 | data 0.13249
+OK       TUM DE_C3 CI hi: paper 0.144 | data 0.14438
+OK       TUM ES_C2 change: paper 0.059 | data 0.05931
+OK       TUM ES_C2 CI lo: paper 0.055 | data 0.05468
+OK       TUM ES_C2 CI hi: paper 0.064 | data 0.06399
+OK       TUM ES_C3 change: paper 0.083 | data 0.08258
+OK       TUM ES_C3 CI lo: paper 0.077 | data 0.07746
+OK       TUM ES_C3 CI hi: paper 0.088 | data 0.08775
+OK       TUM FA_C2 change: paper 0.185 | data 0.18516
+OK       TUM FA_C2 CI lo: paper 0.179 | data 0.17908
+OK       TUM FA_C2 CI hi: paper 0.191 | data 0.19113
+OK       TUM FA_C3 change: paper 0.2 | data 0.20034
+OK       TUM FA_C3 CI lo: paper 0.193 | data 0.19349
+OK       TUM FA_C3 CI hi: paper 0.207 | data 0.20729
+OK       TUM TG263 change: paper 0.087 | data 0.08718
+OK       TUM TG263 CI lo: paper 0.08 | data 0.08001
+OK       TUM TG263 CI hi: paper 0.094 | data 0.09378
+OK       DE_C2 gap closed %: paper 101 | data 101.08
+OK       DE_C3 gap closed %: paper 91 | data 90.90
+OK       ES_C2 gap closed %: paper 65 | data 64.91
+OK       ES_C3 gap closed %: paper 81 | data 80.83
+OK       FA_C2 gap closed %: paper 48 | data 47.87
+OK       FA_C3 gap closed %: paper 78 | data 77.86
+OK       TG263 gap closed %: paper 28 | data 27.63
+OK       DE_C2 vs translate-first: paper 0.05 | data 0.04998
+OK       DE_C2 vs translate-first lo: paper 0.045 | data 0.04516
+OK       DE_C2 vs translate-first hi: paper 0.055 | data 0.05471
+OK       DE_C3 vs translate-first: paper 0.05 | data 0.04974
+OK       DE_C3 vs translate-first lo: paper 0.046 | data 0.04561
+OK       DE_C3 vs translate-first hi: paper 0.054 | data 0.05386
+OK       ES_C2 vs translate-first: paper 0.044 | data 0.04366
+OK       ES_C2 vs translate-first lo: paper 0.039 | data 0.03891
+OK       ES_C2 vs translate-first hi: paper 0.048 | data 0.04844
+OK       ES_C3 vs translate-first: paper 0.052 | data 0.05194
+OK       ES_C3 vs translate-first lo: paper 0.047 | data 0.04744
+OK       ES_C3 vs translate-first hi: paper 0.057 | data 0.05660
+OK       FA_C2 vs translate-first: paper -0.099 | data -0.09898
+OK       FA_C2 vs translate-first lo: paper -0.108 | data -0.10756
+OK       FA_C2 vs translate-first hi: paper -0.09 | data -0.09016
+OK       FA_C3 vs translate-first: paper 0.017 | data 0.01727
+OK       FA_C3 vs translate-first lo: paper 0.012 | data 0.01169
+OK       FA_C3 vs translate-first hi: paper 0.023 | data 0.02313
+OK       TG263 vs translate-first: paper -0.05 | data -0.05048
+OK       TG263 vs translate-first lo: paper -0.055 | data -0.05536
+OK       TG263 vs translate-first hi: paper -0.046 | data -0.04561
+OK       FA name below fine-tuned EN: paper 0.148 | data 0.14813
+OK       ... CI lo: paper 0.141 | data 0.14087
+OK       ... CI hi: paper 0.155 | data 0.15516
+OK       DE name vs fine-tuned EN: paper 0.001 | data 0.00083
+OK       ... CI lo: paper -0.001 | data -0.00120
+OK       ... CI hi: paper 0.003 | data 0.00296
+OK       Cochlea_L change: paper 0.189 | data 0.18936
+OK       Cochlea_L failures before %: paper 78.3 | data 78.346
+OK       Cochlea_L failures after %: paper 31.1 | data 31.102
+OK       Cochlea_R change: paper 0.298 | data 0.29804
+OK       Cochlea_R failures before %: paper 88.4 | data 88.446
+OK       Cochlea_R failures after %: paper 21.1 | data 21.116
+OK       DE_C2 self-check AUROC before: paper 0.918 | data 0.91813
+OK       DE_C2 AUROC after: paper 0.873 | data 0.87251
+OK       ES_C2 self-check AUROC before: paper 0.929 | data 0.92880
+OK       ES_C2 AUROC after: paper 0.821 | data 0.82052
+OK       FA_C2 self-check AUROC before: paper 0.861 | data 0.86149
+OK       FA_C2 AUROC after: paper 0.898 | data 0.89801
+OK       learning curve EN gain, 25 patients: paper 0.055 | data 0.05541
+OK       learning curve EN gain, 50 patients: paper 0.056 | data 0.05642
+OK       learning curve EN gain, 100 patients: paper 0.046 | data 0.04625
+OK       learning curve EN gain, 228 patients: paper 0.019 | data 0.01949
+OK       learning curve mean gain over sets, 25 patients: paper 0.11 | data 0.10988
+OK       learning curve mean gain over sets, 50 patients: paper 0.12 | data 0.12049
+OK       learning curve mean gain over sets, 100 patients: paper 0.104 | data 0.10407
+OK       learning curve mean gain over sets, 228 patients: paper 0.088 | data 0.08839
+OK       seed gains (EN name), min: paper 0.058 | data 0.05777
+OK       seed gains, max: paper 0.059 | data 0.05884
+OK       mean gain over sets, seed 1: paper 0.107 | data 0.10749
+OK       mean gain over sets, seed 2: paper 0.12 | data 0.11986
+OK       GPU-hours of the 12 training runs: paper 18.8 | data 18.820
+OK       adapter parameters (million): paper 3.49 | data 3.4872
+OK       adapter parameters as % of 440 million: paper 0.8 | data 0.793
+
+== Costs of fine-tuning outside the training domain
+OK       HaN-Seg EN_C2 change: paper -0.034 | data -0.03392
+OK       HaN-Seg EN_C2 CI lo: paper -0.041 | data -0.04142
+OK       HaN-Seg EN_C2 CI hi: paper -0.026 | data -0.02616
+OK       HaN-Seg EN_C3 change: paper -0.001 | data -0.00121
+OK       HaN-Seg EN_C3 CI lo: paper -0.008 | data -0.00756
+OK       HaN-Seg EN_C3 CI hi: paper 0.005 | data 0.00498
+OK       HaN-Seg DE_C2 change: paper 0.097 | data 0.09672
+OK       HaN-Seg DE_C2 CI lo: paper 0.088 | data 0.08761
+OK       HaN-Seg DE_C2 CI hi: paper 0.106 | data 0.10565
+OK       HaN-Seg DE_C3 change: paper 0.096 | data 0.09553
+OK       HaN-Seg DE_C3 CI lo: paper 0.085 | data 0.08464
+OK       HaN-Seg DE_C3 CI hi: paper 0.107 | data 0.10733
+OK       HaN-Seg ES_C2 change: paper -0.013 | data -0.01330
+OK       HaN-Seg ES_C2 CI lo: paper -0.02 | data -0.02011
+OK       HaN-Seg ES_C2 CI hi: paper -0.006 | data -0.00635
+OK       HaN-Seg ES_C3 change: paper 0.034 | data 0.03443
+OK       HaN-Seg ES_C3 CI lo: paper 0.025 | data 0.02485
+OK       HaN-Seg ES_C3 CI hi: paper 0.045 | data 0.04475
+OK       HaN-Seg FA_C2 change: paper 0.152 | data 0.15162
+OK       HaN-Seg FA_C2 CI lo: paper 0.143 | data 0.14347
+OK       HaN-Seg FA_C2 CI hi: paper 0.16 | data 0.16016
+OK       HaN-Seg FA_C3 change: paper 0.168 | data 0.16799
+OK       HaN-Seg FA_C3 CI lo: paper 0.157 | data 0.15663
+OK       HaN-Seg FA_C3 CI hi: paper 0.18 | data 0.17993
+OK       HaN-Seg TG263 change: paper 0.049 | data 0.04898
+OK       HaN-Seg TG263 CI lo: paper 0.042 | data 0.04166
+OK       HaN-Seg TG263 CI hi: paper 0.056 | data 0.05605
+OK       pelvis EN_C2 change: paper -0.004 | data -0.00398
+OK       pelvis EN_C2 CI lo: paper -0.006 | data -0.00587
+OK       pelvis EN_C2 CI hi: paper -0.002 | data -0.00210
+OK       pelvis EN_C3 change: paper -0.004 | data -0.00354
+OK       pelvis EN_C3 CI lo: paper -0.006 | data -0.00563
+OK       pelvis EN_C3 CI hi: paper -0.002 | data -0.00151
+OK       pelvis DE_C2 change: paper 0.011 | data 0.01144
+OK       pelvis DE_C2 CI lo: paper 0.009 | data 0.00933
+OK       pelvis DE_C2 CI hi: paper 0.013 | data 0.01350
+OK       pelvis DE_C3 change: paper -0.066 | data -0.06615
+OK       pelvis DE_C3 CI lo: paper -0.069 | data -0.06914
+OK       pelvis DE_C3 CI hi: paper -0.063 | data -0.06329
+OK       pelvis ES_C2 change: paper -0.021 | data -0.02061
+OK       pelvis ES_C2 CI lo: paper -0.022 | data -0.02249
+OK       pelvis ES_C2 CI hi: paper -0.019 | data -0.01871
+OK       pelvis ES_C3 change: paper 0.007 | data 0.00739
+OK       pelvis ES_C3 CI lo: paper 0.005 | data 0.00536
+OK       pelvis ES_C3 CI hi: paper 0.009 | data 0.00935
+OK       pelvis FA_C2 change: paper -0.024 | data -0.02419
+OK       pelvis FA_C2 CI lo: paper -0.026 | data -0.02643
+OK       pelvis FA_C2 CI hi: paper -0.022 | data -0.02181
+OK       pelvis FA_C3 change: paper -0.007 | data -0.00667
+OK       pelvis FA_C3 CI lo: paper -0.008 | data -0.00810
+OK       pelvis FA_C3 CI hi: paper -0.005 | data -0.00520
+OK       pelvis TG263 change: paper -0.01 | data -0.01038
+OK       pelvis TG263 CI lo: paper -0.012 | data -0.01247
+OK       pelvis TG263 CI hi: paper -0.008 | data -0.00829
+OK       pelvic prompt sets non-inferior: paper 6 | data 6.00
+OK       HaN-Seg EN name not non-inferior: paper 1 | data 1.00
+OK       HaN-Seg ES name not non-inferior: paper 1 | data 1.00
+OK       HaN-Seg per-OAR change, min (pituitary): paper -0.053 | data -0.05299
+OK       HaN-Seg per-OAR change, max (oral cavity): paper 0.163 | data 0.16297
+OK       HaN-Seg DE name self-check before: paper 0.83 | data 0.83014
+OK       HaN-Seg DE name self-check after: paper 0.59 | data 0.5895
+OK       pelvic adapters, min: paper -0.026 | data -0.02634
+OK       pelvic adapters, max: paper -0.002 | data -0.00223
+         (by_group rows: anal|all prompt sets|-0.016; anal|EN_C2|-0.005; cervix|all prompt sets|-0.017; cervix|EN_C2|-0.005; endometrium|all prompt sets|-0.017; endometrium|EN_C2|-0.008; prostate bed|all prompt sets|-0.011; prostate bed|EN_C2|-0.006; prostate primary|all prompt sets|-0.013; prostate primary|EN_C2|-0.002; rectal|all prompt sets|-0.004; rectal|EN_C2|+0.003)
+         (negative_transfer rows: exact training negative: excess -0.047 [-0.064, -0.032], ft empty 0.000; same organ, other wording or language: excess -0.072 [-0.093, -0.052], ft empty 0.002)
+OK       kidneys excess loss, exact training texts: paper -0.047 | data -0.04676
+OK       kidneys excess loss, other wordings: paper -0.072 | data -0.07181
+
+== Methods
+OK       LR 5e-4 best inner-validation Dice: paper 0.318 | data 0.31770
+OK       LR 1e-3 best inner-validation Dice: paper 0.245 | data 0.24480
+OK       LR 1e-4 (fold 0, seed 0, all patients) best: paper 0.679 | data 0.67939
+OK       training runs: paper 12 | data 12.00
+OK       GPU hours: paper 18.8 | data 18.820
+OK       trainable parameters (millions): paper 3.49 | data 3.4872
+
+== Additional results
+OK       left femoral head pooled change: paper 0.037 | data 0.03740
+OK       rectum pooled change: paper -0.069 | data -0.06941
+OK       sigmoid pooled change: paper -0.045 | data -0.04502
+OK       sigmoid failure rate after (%): paper 99.6 | data 99.575
+OK       sigmoid failure rate zero-shot (%): paper 96.5 | data 96.497
+OK       rectum failures zero-shot (%): paper 29 | data 28.55
+OK       rectum failures after (%): paper 42 | data 41.58
+OK       sigmoid colon, Spanish name: failures %: paper 78.0 | data 78.025
+OK       rectum, German sentence (contains Mastdarm): paper 0.505 | data 0.50507
+OK       HaN-Seg English name APL: paper 57.3 | data 57.323
+OK       HaN-Seg English sentence APL: paper 66.8 | data 66.787
+OK       Farsi name loss, two decimals: paper 0.28 | data 0.2841
+OK       German name loss, two decimals: paper 0.08 | data 0.0769
+OK       Spanish name loss, two decimals: paper 0.02 | data 0.0156
+OK       HaN-Seg left cochlea, English name: paper 0.69 | data 0.6914
+OK       HaN-Seg right cochlea, English name: paper 0.65 | data 0.6504
+OK       right femoral head, German sentence: paper -0.335 | data -0.33511
+OK       left femoral head, German sentence: paper 0.106 | data 0.10598
+OK       HaN-Seg per-OAR change min (pituitary): paper -0.053 | data -0.05299
+OK       HaN-Seg per-OAR change max (oral cavity): paper 0.163 | data 0.16297
+OK       HaN-Seg per-OAR min is pituitary: paper 1 | data 1.00
+OK       HaN-Seg per-OAR max is oral cavity: paper 1 | data 1.00
+OK       pelvic site change, max (rectal): paper -0.004 | data -0.00374
+OK       pelvic site change, min: paper -0.017 | data -0.01716
+OK       pelvic adapters min: paper -0.026 | data -0.02634
+OK       pelvic adapters max: paper -0.002 | data -0.00223
+OK       kidney excess loss (exact training negative): paper -0.047 | data -0.04676
+OK       kidney excess CI (exact training negative) a: paper -0.064 | data -0.06435
+OK       kidney excess CI (exact training negative) b: paper -0.032 | data -0.03218
+OK       kidney excess loss (same organ, other wording or language): paper -0.072 | data -0.07181
+OK       kidney excess CI (same organ, other wording or language) a: paper -0.093 | data -0.09279
+OK       kidney excess CI (same organ, other wording or language) b: paper -0.052 | data -0.05153
+
+== Surface Dice and added path length
+OK       names ranked EN > ES > DE > FA at 1mm: paper 1 | data 1.00
+OK       names ranked EN > ES > DE > FA at 2mm: paper 1 | data 1.00
+OK       names ranked EN > ES > DE > FA at 3mm: paper 1 | data 1.00
+OK       EN name NSD 1 mm: paper 0.446 | data 0.44585
+OK       EN name NSD 3 mm: paper 0.829 | data 0.82936
+OK       FA name NSD 3 mm: paper 0.509 | data 0.50868
+OK       TUM EN_C2 change NSD 1mm: paper 0.061 | data 0.06125
+OK       TUM EN_C2 change NSD 3mm: paper 0.06 | data 0.06039
+OK       TUM FA_C2 change NSD 1mm: paper 0.128 | data 0.12780
+OK       TUM FA_C2 change NSD 3mm: paper 0.213 | data 0.21347
+OK       HaN-Seg EN change NSD 1 mm: paper -0.044 | data -0.04396
+OK       HaN-Seg EN change NSD 3 mm: paper -0.018 | data -0.01834
+OK       HaN-Seg EN delta_apl_1mm_cm: paper 10.7 | data 10.651
+OK       HaN-Seg EN delta_apl_1mm_cm_lo: paper 9.3 | data 9.321
+OK       HaN-Seg EN delta_apl_1mm_cm_hi: paper 12.0 | data 12.030
+OK       TUM EN zs_apl_1mm_cm: paper 74.6 | data 74.569
+OK       TUM EN ft_apl_1mm_cm: paper 71.1 | data 71.113
+OK       TUM EN delta_apl_1mm_cm: paper -3.5 | data -3.456
+OK       TUM EN delta_apl_1mm_cm_lo: paper -4.1 | data -4.064
+OK       TUM EN delta_apl_1mm_cm_hi: paper -2.8 | data -2.790
+
+== Further values, zero-shot and fine-tuned
+OK       failed English names that failed under all nine prompt sets (%): paper 61.5 | data 61.497
+OK       HaN-Seg FA_C2 AUROC of the check, zero-shot: paper 0.954 | data 0.95398
+OK       HaN-Seg FA_C2 AUROC of the check, adapted: paper 0.945 | data 0.94526
+OK       HaN-Seg DE_C2 AUROC of the check, zero-shot: paper 0.83 | data 0.83014
+OK       HaN-Seg DE_C2 AUROC of the check, adapted: paper 0.589 | data 0.58949
+OK       HaN-Seg ES_C2 AUROC of the check, zero-shot: paper 0.579 | data 0.57886
+OK       HaN-Seg ES_C2 AUROC of the check, adapted: paper 0.568 | data 0.56825
+OK       German name minus English name after adaptation: paper 0.001 | data 0.00083
+OK       TG-263 key Dice (TUM): paper 0.544 | data 0.54437
+OK       German name Dice (TUM): paper 0.605 | data 0.60510
+
+== Sentence against name
+OK       gap closed, smallest (%): paper 28 | data 27.63
+OK       gap closed, largest (%): paper 101 | data 101.08
+
+== Consistency check outside head and neck, forgetting on HaN-Seg, boundary metrics, metric agreement
+OK       HaN-Seg English name: OARs with a loss: paper 13 | data 13.00
+OK       HaN-Seg English name: OARs with a loss and CI below zero: paper 11 | data 11.00
+OK       HaN-Seg English name change, Cochlea_L: paper -0.124 | data -0.12423
+OK       HaN-Seg English name change, Pituitary: paper -0.085 | data -0.08550
+OK       HaN-Seg English name change, Bone_Mandible: paper -0.061 | data -0.06066
+OK       HaN-Seg English name change, OpticNrv_R: paper -0.061 | data -0.06136
+OK       Farsi name surface Dice 1 mm: paper 0.273 | data 0.27340
+OK       Farsi name surface Dice 3 mm: paper 0.509 | data 0.50868
+OK       English name: surface beyond 3 mm (%): paper 17 | data 17.06
+OK       Farsi name: surface beyond 3 mm (%), 'about half': paper 49 | data 49.13
+OK       relative APL English name, TUM: paper 0.63 | data 0.6264
+OK       relative APL Farsi name, TUM: paper 0.79 | data 0.7902
+OK       tum: mean change over all cells: paper 0.11 | data 0.1111
+OK       tum: SD over all cells: paper 0.15 | data 0.1515
+OK       hanseg: mean change over all cells: paper 0.06 | data 0.0607
+OK       hanseg: SD over all cells: paper 0.16 | data 0.1576
+OK       tum_pelvis: mean change over all cells: paper -0.01 | data -0.0120
+OK       tum_pelvis: SD over all cells: paper 0.06 | data 0.0628
+
+== Share of the three most affected organs, prior from the prompt set itself
+OK       fold 0, English name, 228 patients, seed 0 (unrounded 0.0195 would print 0.019): paper 0.019 | data 0.01949
+
+== Sensitivity analysis with clinician-preferred terms (post hoc)
+OK       alternatives in total: paper 47 | data 47.00
+OK       core alternatives: paper 33 | data 33.00
+OK       core alternatives, head and neck: paper 17 | data 17.00
+OK       core alternatives, pelvis: paper 16 | data 16.00
+OK       Latin forms: paper 14 | data 14.00
+OK       rows marked as low priority: paper 4 | data 4.00
+OK       result lines: paper 156 | data 156.00
+OK       reproduction lines: paper 32 | data 32.00
+OK       reproduction: largest Dice difference: paper 0.01 | data 0.00990
+OK       reproduction: smallest share within 0.001 (%): paper 97.6 | data 97.620
+OK       core zero-shot rows: paper 33 | data 33.00
+OK       smallest change: paper -0.097 | data -0.09716
+OK       largest change: paper 0.732 | data 0.73169
+OK       CI excludes zero: paper 24 | data 24.00
+OK       ... gains: paper 15 | data 15.00
+OK       ... losses: paper 9 | data 9.00
+OK       Holm-adjusted p below 0.05: paper 22 | data 22.00
+OK       gains beyond the margin: paper 11 | data 11.00
+OK       losses beyond the margin: paper 4 | data 4.00
+OK       within the margin: paper 16 | data 16.00
+OK       rectum, German name: Mastdarm: paper 0.0 | data 0.00000
+OK       rectum, German name: Rektum: paper 0.732 | data 0.73169
+OK       rectum, German name: change: paper 0.732 | data 0.73169
+OK       rectum, German name: CI lo: paper 0.721 | data 0.72068
+OK       rectum, German name: CI hi: paper 0.742 | data 0.74233
+OK       rectum, German name: English name: paper 0.738 | data 0.73849
+OK       rectum, German name: failed before (%): paper 100.0 | data 100.000
+OK       rectum, German name: failed after (%): paper 1.4 | data 1.400
+OK       rectum, German name: empty before (%): paper 33.0 | data 33.000
+OK       rectum, German name: empty after (%): paper 0.0 | data 0.000
+OK       rectum, German sentence: as run: paper 0.505 | data 0.50507
+OK       rectum, German sentence: Rektum: paper 0.664 | data 0.66436
+OK       rectum, German sentence: change: paper 0.159 | data 0.15929
+OK       rectum, German sentence: CI lo: paper 0.141 | data 0.14060
+OK       rectum, German sentence: CI hi: paper 0.177 | data 0.17734
+OK       rectum, German sentence: English sentence: paper 0.632 | data 0.63152
+OK       ALT58 TUM head and neck, zero-shot change: paper 0.134 | data 0.13392
+OK       ALT59 TUM head and neck, zero-shot change: paper 0.064 | data 0.06414
+OK       ALT62 TUM head and neck, zero-shot change: paper 0.151 | data 0.15071
+OK       ALT70 TUM head and neck, zero-shot change: paper 0.106 | data 0.10630
+OK       ALT57 TUM head and neck, zero-shot change: paper 0.018 | data 0.01778
+OK       ALT65 TUM head and neck, zero-shot change: paper 0.038 | data 0.03808
+OK       ALT71 TUM head and neck, zero-shot change: paper 0.079 | data 0.07923
+OK       ALT72 TUM head and neck, zero-shot change: paper 0.05 | data 0.05002
+OK       ALT63 TUM head and neck, zero-shot change: paper 0.029 | data 0.02900
+OK       ALT64 TUM head and neck, zero-shot change: paper -0.08 | data -0.08043
+OK       ALT60 TUM head and neck, zero-shot change: paper 0.007 | data 0.00744
+OK       ALT61 TUM head and neck, zero-shot change: paper 0.034 | data 0.03444
+OK       ALT68 TUM head and neck, zero-shot change: paper -0.029 | data -0.02916
+OK       ALT69 TUM head and neck, zero-shot change: paper -0.033 | data -0.03346
+OK       Parotis, left: reaches the English name within 0.005: paper 1 | data 1.00
+OK       Spanish alternatives: largest absolute change: paper 0.018 | data 0.01762
+OK       Sigma: Dice as run: paper 0.097 | data 0.09716
+OK       Sigma: Dice: paper 0.0 | data 0.00000
+OK       Sigma: empty masks (%): paper 100.0 | data 100.000
+OK       Darm (bowel bag): Dice: paper 0.033 | data 0.03313
+OK       ALT16 Farsi femoral head, alternative: empty masks (%): paper 100.0 | data 100.000
+OK       ALT17 Farsi femoral head, alternative: empty masks (%): paper 100.0 | data 100.000
+OK       ALT18 Farsi femoral head, alternative: empty masks (%): paper 100.0 | data 100.000
+OK       ALT19 Farsi femoral head, alternative: empty masks (%): paper 100.0 | data 100.000
+OK       preferred tum_pelvis DE_C2: gap as run: paper -0.102 | data -0.10245
+OK       ... gap with the alternatives: paper -0.008 | data -0.00829
+OK       ... CI lo: paper -0.011 | data -0.01117
+OK       ... CI hi: paper -0.005 | data -0.00549
+OK       preferred tum DE_C2: gap as run: paper -0.077 | data -0.07694
+OK       ... gap with the alternatives: paper -0.056 | data -0.05567
+OK       ... CI lo: paper -0.059 | data -0.05882
+OK       ... CI hi: paper -0.052 | data -0.05229
+OK       preferred tum DE_C3: gap as run: paper -0.089 | data -0.08869
+OK       ... gap with the alternatives: paper -0.077 | data -0.07748
+OK       ... CI lo: paper -0.082 | data -0.08171
+OK       ... CI hi: paper -0.073 | data -0.07297
+OK       latin tum DE_C2: gap as run: paper -0.077 | data -0.07694
+OK       ... gap with the alternatives: paper -0.019 | data -0.01944
+OK       ... CI lo: paper -0.022 | data -0.02231
+OK       ... CI hi: paper -0.017 | data -0.01673
+OK       German pelvic name gap closed (%): paper 92 | data 92.00
+OK       tum_pelvis DE_C3: gap as run: paper 0.009 | data 0.00891
+OK       ... gap with the preferred terms: paper 0.032 | data 0.03167
+OK       hanseg DE_C2: gap as run: paper -0.136 | data -0.13553
+OK       ... gap with the preferred terms: paper -0.084 | data -0.08442
+OK       hanseg DE_C3: gap as run: paper -0.106 | data -0.10577
+OK       ... gap with the preferred terms: paper -0.069 | data -0.06856
+OK       tum_pelvis FA_C2: gap as run: paper -0.189 | data -0.18901
+OK       ... gap with the preferred terms: paper -0.189 | data -0.18901
+OK       tum_pelvis FA_C3: gap as run: paper -0.187 | data -0.18730
+OK       ... gap with the preferred terms: paper -0.187 | data -0.18730
+OK       tum_pelvis ES_C2: gap as run: paper 0.028 | data 0.02802
+OK       ... gap with the preferred terms: paper 0.028 | data 0.02792
+OK       tum_pelvis ES_C3: gap as run: paper -0.011 | data -0.01123
+OK       ... gap with the preferred terms: paper -0.017 | data -0.01653
+OK       tum ES_C3: gap as run: paper -0.031 | data -0.03064
+OK       ... gap with the preferred terms: paper -0.031 | data -0.03063
+OK       fine-tuned, German names with preferred terms: Dice: paper 0.731 | data 0.73087
+OK       ... as run: paper 0.732 | data 0.73202
+OK       ... change: paper -0.001 | data -0.00114
+OK       ... CI lo: paper -0.003 | data -0.00259
+OK       ... CI hi: paper 0.0 | data 0.00029
+OK       fine-tuned: alternatives within the margin: paper 27 | data 27.00
+OK       fine-tuned: Rektum: paper 0.682 | data 0.68183
+OK       fine-tuned: English name, rectum: paper 0.696 | data 0.69596
+OK       fine-tuned: Mastdarm: paper 0.0 | data 0.00003
+OK       HaN-Seg: alternatives: paper 17 | data 17.00
+OK       HaN-Seg: CI excludes zero: paper 13 | data 13.00
+OK       ... gains: paper 11 | data 11.00
+OK       ... losses: paper 2 | data 2.00
+OK       HaN-Seg: Chiasma: paper 0.368 | data 0.36763
+OK       HaN-Seg: Parotis, left: paper 0.242 | data 0.24220
+OK       Latin forms: German names as run: paper 0.605 | data 0.60510
+OK       ... with Latin forms: paper 0.663 | data 0.66260
+OK       Latin forms: gains with a CI above zero: paper 11 | data 11.00
+OK       Nervus opticus, right: paper 0.338 | data 0.33798
+OK       Mandibula, sentence: paper 0.158 | data 0.15751
+OK       Cavum oris: as run: paper 0.466 | data 0.46632
+OK       Cavum oris: paper 0.043 | data 0.04326
+
+== LoRA fine-tuning against translation to English in the three cohorts (post hoc outside TUM head and neck)
+OK       TUM DE_C2 fine-tuned minus translation: paper 0.05 | data 0.04998
+OK       TUM DE_C2 equals translate_comparator.csv: paper 0.049979 | data 0.04997890
+OK       TUM DE_C3 fine-tuned minus translation: paper 0.05 | data 0.04974
+OK       TUM DE_C3 equals translate_comparator.csv: paper 0.049741 | data 0.04974120
+OK       TUM ES_C2 fine-tuned minus translation: paper 0.044 | data 0.04366
+OK       TUM ES_C2 equals translate_comparator.csv: paper 0.04366 | data 0.04365960
+OK       TUM ES_C3 fine-tuned minus translation: paper 0.052 | data 0.05194
+OK       TUM ES_C3 equals translate_comparator.csv: paper 0.051943 | data 0.05194310
+OK       TUM FA_C2 fine-tuned minus translation: paper -0.099 | data -0.09898
+OK       TUM FA_C2 equals translate_comparator.csv: paper -0.098977 | data -0.09897730
+OK       TUM FA_C3 fine-tuned minus translation: paper 0.017 | data 0.01727
+OK       TUM FA_C3 equals translate_comparator.csv: paper 0.017275 | data 0.01727470
+OK       TUM TG263 fine-tuned minus translation: paper -0.05 | data -0.05048
+OK       TUM TG263 equals translate_comparator.csv: paper -0.05048 | data -0.05048010
+OK       German and Spanish prompts above translation in the training cohort, smallest: paper 0.044 | data 0.04366
+OK       ... largest: paper 0.052 | data 0.05194
+OK       hanseg: prompt sets significantly below translation (Holm p < 0.05): paper 6 | data 6.00
+OK       hanseg: smallest significant loss against translation: paper 0.01 | data 0.01025
+OK       hanseg: largest: paper 0.211 | data 0.21113
+OK       tum_pelvis: prompt sets significantly below translation (Holm p < 0.05): paper 5 | data 5.00
+OK       tum_pelvis: smallest significant loss against translation: paper 0.057 | data 0.05724
+OK       tum_pelvis: largest: paper 0.218 | data 0.21814
+OK       HaN-Seg: prompt sets with a mean below translation: paper 7 | data 7.00
+OK       TUM pelvis: Spanish name above translation: paper 0.008 | data 0.00844
+OK       prompt sets significantly below translation outside the training cohort (of 14): paper 11 | data 11.00
+OK       TUM: fine-tuned prompt sets above the fine-tuned English prompt with a CI above zero: paper 0 | data 0.00
+OK       tum DE_C2 gap to English after fine-tuning equals the gap table: paper 0.00083 | data 0.00082989
+OK       tum DE_C3 gap to English after fine-tuning equals the gap table: paper -0.008074 | data -0.00807398
+OK       tum ES_C2 gap to English after fine-tuning equals the gap table: paper -0.005489 | data -0.00548944
+OK       tum ES_C3 gap to English after fine-tuning equals the gap table: paper -0.005872 | data -0.00587213
+OK       tum FA_C2 gap to English after fine-tuning equals the gap table: paper -0.148126 | data -0.14812600
+OK       tum FA_C3 gap to English after fine-tuning equals the gap table: paper -0.04054 | data -0.04054050
+OK       tum TG263 gap to English after fine-tuning equals the gap table: paper -0.099629 | data -0.09962920
+OK       hanseg DE_C2 gap to English after fine-tuning equals the gap table: paper -0.004887 | data -0.00488675
+OK       hanseg DE_C3 gap to English after fine-tuning equals the gap table: paper -0.00904 | data -0.00903983
+OK       hanseg ES_C2 gap to English after fine-tuning equals the gap table: paper -0.003101 | data -0.00310133
+OK       hanseg ES_C3 gap to English after fine-tuning equals the gap table: paper -0.002039 | data -0.00203850
+OK       hanseg FA_C2 gap to English after fine-tuning equals the gap table: paper -0.1772 | data -0.17720000
+OK       hanseg FA_C3 gap to English after fine-tuning equals the gap table: paper -0.10064 | data -0.10064000
+OK       hanseg TG263 gap to English after fine-tuning equals the gap table: paper -0.077925 | data -0.07792450
+OK       tum_pelvis DE_C2 gap to English after fine-tuning equals the gap table: paper -0.08955 | data -0.08955000
+OK       tum_pelvis DE_C3 gap to English after fine-tuning equals the gap table: paper -0.053702 | data -0.05370210
+OK       tum_pelvis ES_C2 gap to English after fine-tuning equals the gap table: paper 0.012417 | data 0.01241670
+OK       tum_pelvis ES_C3 gap to English after fine-tuning equals the gap table: paper -0.000231 | data -0.00023077
+OK       tum_pelvis FA_C2 gap to English after fine-tuning equals the gap table: paper -0.214158 | data -0.21415800
+OK       tum_pelvis FA_C3 gap to English after fine-tuning equals the gap table: paper -0.195842 | data -0.19584200
+OK       tum_pelvis TG263 gap to English after fine-tuning equals the gap table: paper -0.067677 | data -0.06767700
+
+== Language gap closed by fine-tuning in HaN-Seg and TUM pelvis
+OK       hanseg DE_C2 language gap closed %: paper 96 | data 96.39
+OK       hanseg DE_C3 language gap closed %: paper 91 | data 91.45
+OK       hanseg ES_C2 language gap closed %: paper 87 | data 86.93
+OK       hanseg ES_C3 language gap closed %: paper 95 | data 94.59
+OK       hanseg FA_C2 language gap closed %: paper 51 | data 51.15
+OK       hanseg FA_C3 language gap closed %: paper 63 | data 62.70
+OK       hanseg TG263 language gap closed %: paper 52 | data 51.55
+OK       tum_pelvis DE_C2 language gap closed %: paper 15 | data 14.69
+OK       tum_pelvis ES_C3 language gap closed %: paper 98 | data 97.93
+OK       tum_pelvis FA_C2 language gap closed %: paper -10 | data -10.42
+OK       tum_pelvis FA_C3 language gap closed %: paper -2 | data -1.63
+OK       tum_pelvis TG263 language gap closed %: paper -10 | data -10.44
+OK       tum_pelvis DE_C3: zero-shot gap not negative, so no gap to close (1 = true): paper 1 | data 1.00
+OK       tum_pelvis ES_C2: zero-shot gap not negative, so no gap to close (1 = true): paper 1 | data 1.00
+OK       pelvis German sentence: gap to English after fine-tuning: paper 0.054 | data 0.05370
+OK       pelvis Spanish name: advantage zero-shot: paper 0.029 | data 0.02905
+OK       ... after fine-tuning: paper 0.012 | data 0.01242
+OK       pelvis Spanish sentence: zero-shot gap: paper 0.011 | data 0.01116
+OK       HaN-Seg: smallest share of the gap closed: paper 51 | data 51.15
+OK       HaN-Seg: largest share of the gap closed: paper 96 | data 96.39
+OK       pelvis: prompt sets whose gap widened: paper 3 | data 3.00
+OK       largest Holm-adjusted p of the change of the gap over the three cohorts (below 0.001): paper 0.0 | data 0.00040
+
+SUMMARY: 492 numbers reproduced, 0 mismatches

@@ -1,0 +1,9 @@
+# Versions used for the reported results (Python 3.12.3)
+voxtell==0.1.2          # default checkpoint v1.1, Hugging Face revision 4e3afba
+torch==2.11.0
+nnunetv2==2.8.1
+scipy==1.18.1
+numpy
+SimpleITK
+matplotlib              # figures of the analysis report (exp_ft/ft_viz.py)
+pytest                  # tests

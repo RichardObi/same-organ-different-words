@@ -1,0 +1,15 @@
+structure,zs_failures,ft_failures
+Cochlea_R,222,53
+Cochlea_L,199,79
+OpticChiasm,34,33
+OpticNrv_R,27,24
+OpticNrv_L,22,26
+Pituitary,21,13
+Glnd_Submand_R,12,5
+Glnd_Submand_L,8,3
+SpinalCord,7,1
+Brainstem,3,3
+Bone_Mandible,3,0
+Parotid_R,2,2
+Parotid_L,1,2
+Cavity_Oral,0,0

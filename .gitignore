@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# data, model outputs and per-contour tables never belong in this repository
+data/
+voxtell_ft*/
+*.nrrd
+*.nii
+*.nii.gz
+*.dcm
+contours_*.csv
+benchmark_check_*.csv

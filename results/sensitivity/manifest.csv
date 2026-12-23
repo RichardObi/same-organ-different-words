@@ -1,0 +1,48 @@
+id,variant,region,structure,set,original,alternative,low_priority,proposed_by
+ALT01,preferred,pelvis,Rectum,DE_C2,Mastdarm,Rektum,0,reviewer
+ALT02,preferred,pelvis,Rectum,DE_C3,"Segmentiere den Mastdarm, den letzten Abschnitt des Dickdarms, der vor dem Kreuzbein vom Sigmadarm bis zum Analkanal verläuft.","Segmentiere das Rektum, den letzten Abschnitt des Dickdarms, der vor dem Kreuzbein vom Sigma bis zum Analkanal verläuft.",0,study team
+ALT03,preferred,pelvis,Colon_Sigmoid,DE_C2,Sigmadarm,Sigma,0,reviewer
+ALT04,preferred,pelvis,Colon_Sigmoid,DE_C3,"Segmentiere den Sigmadarm, den überwiegend im Becken gelegenen S-förmigen Abschnitt des Dickdarms zwischen dem absteigenden Dickdarm und dem Mastdarm.","Segmentiere das Sigma, den überwiegend im Becken gelegenen S-förmigen Abschnitt des Dickdarms zwischen dem absteigenden Dickdarm und dem Rektum.",0,study team
+ALT05,preferred,pelvis,Bladder,ES_C2,vejiga urinaria,vejiga,0,reviewer
+ALT06,preferred,pelvis,Bladder,ES_C3,"Segmenta la vejiga urinaria, el órgano muscular hueco que almacena la orina, situado en la parte anterior de la pelvis, por detrás de la sínfisis del pubis.","Segmenta la vejiga, el órgano muscular hueco que almacena la orina, situado en la parte anterior de la pelvis, por detrás de la sínfisis del pubis.",0,study team
+ALT07,preferred,pelvis,Femur_Head_L,ES_C3,"Segmenta la cabeza femoral izquierda, el extremo superior redondeado del fémur izquierdo, que se aloja en el acetábulo izquierdo.","Segmenta la cabeza femoral izquierda, el extremo proximal redondeado del fémur izquierdo, que se aloja en el acetábulo izquierdo.",0,reviewer
+ALT09,preferred,pelvis,Femur_Head_R,ES_C3,"Segmenta la cabeza femoral derecha, el extremo superior redondeado del fémur derecho, que se aloja en el acetábulo derecho.","Segmenta la cabeza femoral derecha, el extremo proximal redondeado del fémur derecho, que se aloja en el acetábulo derecho.",0,reviewer
+ALT11,preferred,pelvis,PenileBulb,ES_C2,bulbo del pene,bulbo peneano,1,reviewer
+ALT15,preferred,pelvis,PenileBulb,FA_C3,پیاز آلت تناسلی را سگمنت کنید؛ انتهای خلفی و برآمده جسم اسفنجی در ریشه آلت تناسلی که در خط وسط، درست زیر کف لگن قرار دارد.,پیاز آلت تناسلی را سگمنت کنید؛ انتهای خلفی و برآمده جسم اسفنجی در قاعده آلت تناسلی که در خط وسط، درست زیر کف لگن قرار دارد.,1,reviewer
+ALT16,preferred,pelvis,Femur_Head_L,FA_C2,سر استخوان ران چپ,سر فمور چپ,0,study team
+ALT17,preferred,pelvis,Femur_Head_L,FA_C3,سر استخوان ران چپ را سگمنت کنید؛ انتهای فوقانی و گرد استخوان ران چپ که درون استابولوم چپ قرار دارد.,سر فمور چپ را سگمنت کنید؛ انتهای فوقانی و گرد استخوان ران چپ که درون استابولوم چپ قرار دارد.,0,study team
+ALT18,preferred,pelvis,Femur_Head_R,FA_C2,سر استخوان ران راست,سر فمور راست,0,study team
+ALT19,preferred,pelvis,Femur_Head_R,FA_C3,سر استخوان ران راست را سگمنت کنید؛ انتهای فوقانی و گرد استخوان ران راست که درون استابولوم راست قرار دارد.,سر فمور راست را سگمنت کنید؛ انتهای فوقانی و گرد استخوان ران راست که درون استابولوم راست قرار دارد.,0,study team
+ALT34,latin,hn,Brainstem,DE_C2,Hirnstamm,Truncus cerebri,0,reviewer
+ALT35,latin,hn,SpinalCord,DE_C2,Rückenmark,Medulla spinalis,0,reviewer
+ALT36,latin,hn,Bone_Mandible,DE_C2,Unterkiefer,Mandibula,0,reviewer
+ALT37,latin,hn,Cavity_Oral,DE_C2,Mundhöhle,Cavum oris,0,reviewer
+ALT38,latin,hn,Parotid_L,DE_C2,linke Ohrspeicheldrüse,linke Glandula parotidea,0,reviewer
+ALT39,latin,hn,Parotid_R,DE_C2,rechte Ohrspeicheldrüse,rechte Glandula parotidea,0,reviewer
+ALT42,latin,hn,OpticNrv_L,DE_C2,linker Sehnerv,linker Nervus opticus,0,reviewer
+ALT43,latin,hn,OpticNrv_R,DE_C2,rechter Sehnerv,rechter Nervus opticus,0,reviewer
+ALT44,latin,hn,OpticChiasm,DE_C2,Sehnervenkreuzung,Chiasma opticum,0,reviewer
+ALT45,latin,hn,Pituitary,DE_C2,Hirnanhangsdrüse,Glandula pituitaria,0,reviewer
+ALT48,latin,hn,Brainstem,DE_C3,"Segmentiere den Hirnstamm, der die Großhirnhälften mit dem Rückenmark verbindet und Mittelhirn, Brücke und verlängertes Mark umfasst.","Segmentiere den Truncus cerebri, der die Großhirnhemisphären mit dem Rückenmark verbindet und Mesencephalon, Pons und Medulla umfasst.",0,reviewer
+ALT49,latin,hn,Bone_Mandible,DE_C3,"Segmentiere den Unterkiefer, den hufeisenförmigen Kieferknochen, der die unteren Zähne trägt.","Segmentiere die Mandibula, den hufeisenförmigen Unterkieferknochen, der die unteren Zähne trägt.",0,reviewer
+ALT50,latin,hn,Parotid_L,DE_C3,"Segmentiere die linke Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des linken Ohres.","Segmentiere die linke Glandula parotidea, die große Speicheldrüse vor und unterhalb des linken Ohres.",0,reviewer
+ALT51,latin,hn,Parotid_R,DE_C3,"Segmentiere die rechte Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des rechten Ohres.","Segmentiere die rechte Glandula parotidea, die große Speicheldrüse vor und unterhalb des rechten Ohres.",0,reviewer
+ALT53,preferred,pelvis,PenileBulb,ES_C3,"Segmenta el bulbo del pene, el extremo posterior ensanchado del cuerpo esponjoso en la raíz del pene, situado en la línea media justo por debajo del suelo pélvico.","Segmenta el bulbo peneano, el extremo posterior ensanchado del cuerpo esponjoso en la raíz del pene, situado en la línea media justo por debajo del suelo pélvico.",1,study team
+ALT54,preferred,hn,Pituitary,ES_C3,"Segmenta la hipófisis, la pequeña glándula endocrina maestra situada en la silla turca, en la base del cerebro.","Segmenta la hipófisis, la pequeña glándula endocrina principal situada en el interior de la silla turca, en la base del cerebro.",0,study team
+ALT57,preferred,hn,SpinalCord,DE_C2,Rückenmark,Myelon,0,reviewer
+ALT58,preferred,hn,Parotid_L,DE_C2,linke Ohrspeicheldrüse,linke Parotis,0,reviewer
+ALT59,preferred,hn,Parotid_R,DE_C2,rechte Ohrspeicheldrüse,rechte Parotis,0,reviewer
+ALT60,preferred,hn,Glnd_Submand_L,DE_C2,linke Unterkieferspeicheldrüse,linke Glandula submandibularis,0,reviewer
+ALT61,preferred,hn,Glnd_Submand_R,DE_C2,rechte Unterkieferspeicheldrüse,rechte Glandula submandibularis,0,reviewer
+ALT62,preferred,hn,OpticChiasm,DE_C2,Sehnervenkreuzung,Chiasma,0,reviewer
+ALT63,preferred,hn,Cochlea_L,DE_C2,linke Hörschnecke,linke Cochlea,0,reviewer
+ALT64,preferred,hn,Cochlea_R,DE_C2,rechte Hörschnecke,rechte Cochlea,0,reviewer
+ALT65,preferred,hn,SpinalCord,DE_C3,"Segmentiere das Rückenmark, das Nervengewebe, das im knöchernen Wirbelkanal vom Hirnstamm abwärts verläuft.","Segmentiere das Myelon, das Nervengewebe, das im knöchernen Wirbelkanal vom Hirnstamm abwärts verläuft.",0,study team
+ALT66,preferred,hn,Parotid_L,DE_C3,"Segmentiere die linke Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des linken Ohres.","Segmentiere die linke Parotis, die große Speicheldrüse vor und unterhalb des linken Ohres.",0,study team
+ALT67,preferred,hn,Parotid_R,DE_C3,"Segmentiere die rechte Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des rechten Ohres.","Segmentiere die rechte Parotis, die große Speicheldrüse vor und unterhalb des rechten Ohres.",0,study team
+ALT68,preferred,hn,Glnd_Submand_L,DE_C3,"Segmentiere die linke Unterkieferspeicheldrüse, die Speicheldrüse unterhalb der linken Seite des Unterkiefers.","Segmentiere die linke Glandula submandibularis, die Speicheldrüse unterhalb der linken Seite des Unterkiefers.",0,study team
+ALT69,preferred,hn,Glnd_Submand_R,DE_C3,"Segmentiere die rechte Unterkieferspeicheldrüse, die Speicheldrüse unterhalb der rechten Seite des Unterkiefers.","Segmentiere die rechte Glandula submandibularis, die Speicheldrüse unterhalb der rechten Seite des Unterkiefers.",0,study team
+ALT70,preferred,hn,OpticChiasm,DE_C3,"Segmentiere die Sehnervenkreuzung, an der sich die beiden Sehnerven oberhalb der Hirnanhangsdrüse an der Basis des Gehirns kreuzen.","Segmentiere das Chiasma, an dem sich die beiden Sehnerven oberhalb der Hirnanhangsdrüse an der Basis des Gehirns kreuzen.",0,study team
+ALT71,preferred,hn,Cochlea_L,DE_C3,"Segmentiere die linke Hörschnecke, den kleinen spiralförmigen Hohlraum des linken Innenohrs, der für das Hören zuständig ist.","Segmentiere die linke Cochlea, den kleinen spiralförmigen Hohlraum des linken Innenohrs, der für das Hören zuständig ist.",0,study team
+ALT72,preferred,hn,Cochlea_R,DE_C3,"Segmentiere die rechte Hörschnecke, den kleinen spiralförmigen Hohlraum des rechten Innenohrs, der für das Hören zuständig ist.","Segmentiere die rechte Cochlea, den kleinen spiralförmigen Hohlraum des rechten Innenohrs, der für das Hören zuständig ist.",0,study team
+ALT73,preferred,pelvis,BowelBag,DE_C2,Darmsack,Darm,1,reviewer

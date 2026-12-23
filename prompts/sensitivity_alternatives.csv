@@ -1,0 +1,48 @@
+id,region,structure_id,language,level,original,alternative,action,alternative_text_by
+ALT01,pelvis,Rectum,DE,C2 name,Mastdarm,Rektum,TEST,reviewer
+ALT02,pelvis,Rectum,DE,C3 sentence,"Segmentiere den Mastdarm, den letzten Abschnitt des Dickdarms, der vor dem Kreuzbein vom Sigmadarm bis zum Analkanal verläuft.","Segmentiere das Rektum, den letzten Abschnitt des Dickdarms, der vor dem Kreuzbein vom Sigma bis zum Analkanal verläuft.",TEST,study team
+ALT03,pelvis,Colon_Sigmoid,DE,C2 name,Sigmadarm,Sigma,TEST,reviewer
+ALT04,pelvis,Colon_Sigmoid,DE,C3 sentence,"Segmentiere den Sigmadarm, den überwiegend im Becken gelegenen S-förmigen Abschnitt des Dickdarms zwischen dem absteigenden Dickdarm und dem Mastdarm.","Segmentiere das Sigma, den überwiegend im Becken gelegenen S-förmigen Abschnitt des Dickdarms zwischen dem absteigenden Dickdarm und dem Rektum.",TEST,study team
+ALT05,pelvis,Bladder,ES,C2 name,vejiga urinaria,vejiga,TEST,reviewer
+ALT06,pelvis,Bladder,ES,C3 sentence,"Segmenta la vejiga urinaria, el órgano muscular hueco que almacena la orina, situado en la parte anterior de la pelvis, por detrás de la sínfisis del pubis.","Segmenta la vejiga, el órgano muscular hueco que almacena la orina, situado en la parte anterior de la pelvis, por detrás de la sínfisis del pubis.",TEST,study team
+ALT07,pelvis,Femur_Head_L,ES,C3 sentence,"Segmenta la cabeza femoral izquierda, el extremo superior redondeado del fémur izquierdo, que se aloja en el acetábulo izquierdo.","Segmenta la cabeza femoral izquierda, el extremo proximal redondeado del fémur izquierdo, que se aloja en el acetábulo izquierdo.",TEST,reviewer
+ALT09,pelvis,Femur_Head_R,ES,C3 sentence,"Segmenta la cabeza femoral derecha, el extremo superior redondeado del fémur derecho, que se aloja en el acetábulo derecho.","Segmenta la cabeza femoral derecha, el extremo proximal redondeado del fémur derecho, que se aloja en el acetábulo derecho.",TEST,reviewer
+ALT11,pelvis,PenileBulb,ES,C2 name,bulbo del pene,bulbo peneano,TEST (low priority),reviewer
+ALT15,pelvis,PenileBulb,FA,C3 sentence,پیاز آلت تناسلی را سگمنت کنید؛ انتهای خلفی و برآمده جسم اسفنجی در ریشه آلت تناسلی که در خط وسط، درست زیر کف لگن قرار دارد.,پیاز آلت تناسلی را سگمنت کنید؛ انتهای خلفی و برآمده جسم اسفنجی در قاعده آلت تناسلی که در خط وسط، درست زیر کف لگن قرار دارد.,TEST (low priority),reviewer
+ALT16,pelvis,Femur_Head_L,FA,C2 name,سر استخوان ران چپ,سر فمور چپ,TEST,study team
+ALT17,pelvis,Femur_Head_L,FA,C3 sentence,سر استخوان ران چپ را سگمنت کنید؛ انتهای فوقانی و گرد استخوان ران چپ که درون استابولوم چپ قرار دارد.,سر فمور چپ را سگمنت کنید؛ انتهای فوقانی و گرد استخوان ران چپ که درون استابولوم چپ قرار دارد.,TEST,study team
+ALT18,pelvis,Femur_Head_R,FA,C2 name,سر استخوان ران راست,سر فمور راست,TEST,study team
+ALT19,pelvis,Femur_Head_R,FA,C3 sentence,سر استخوان ران راست را سگمنت کنید؛ انتهای فوقانی و گرد استخوان ران راست که درون استابولوم راست قرار دارد.,سر فمور راست را سگمنت کنید؛ انتهای فوقانی و گرد استخوان ران راست که درون استابولوم راست قرار دارد.,TEST,study team
+ALT34,head and neck,Brainstem,DE,C2 name,Hirnstamm,Truncus cerebri,TEST (optional),reviewer
+ALT35,head and neck,SpinalCord,DE,C2 name,Rückenmark,Medulla spinalis,TEST (optional),reviewer
+ALT36,head and neck,Bone_Mandible,DE,C2 name,Unterkiefer,Mandibula,TEST (optional),reviewer
+ALT37,head and neck,Cavity_Oral,DE,C2 name,Mundhöhle,Cavum oris,TEST (optional),reviewer
+ALT38,head and neck,Parotid_L,DE,C2 name,linke Ohrspeicheldrüse,linke Glandula parotidea,TEST (optional),reviewer
+ALT39,head and neck,Parotid_R,DE,C2 name,rechte Ohrspeicheldrüse,rechte Glandula parotidea,TEST (optional),reviewer
+ALT42,head and neck,OpticNrv_L,DE,C2 name,linker Sehnerv,linker Nervus opticus,TEST (optional),reviewer
+ALT43,head and neck,OpticNrv_R,DE,C2 name,rechter Sehnerv,rechter Nervus opticus,TEST (optional),reviewer
+ALT44,head and neck,OpticChiasm,DE,C2 name,Sehnervenkreuzung,Chiasma opticum,TEST (optional),reviewer
+ALT45,head and neck,Pituitary,DE,C2 name,Hirnanhangsdrüse,Glandula pituitaria,TEST (optional),reviewer
+ALT48,head and neck,Brainstem,DE,C3 sentence,"Segmentiere den Hirnstamm, der die Großhirnhälften mit dem Rückenmark verbindet und Mittelhirn, Brücke und verlängertes Mark umfasst.","Segmentiere den Truncus cerebri, der die Großhirnhemisphären mit dem Rückenmark verbindet und Mesencephalon, Pons und Medulla umfasst.",TEST (optional),reviewer
+ALT49,head and neck,Bone_Mandible,DE,C3 sentence,"Segmentiere den Unterkiefer, den hufeisenförmigen Kieferknochen, der die unteren Zähne trägt.","Segmentiere die Mandibula, den hufeisenförmigen Unterkieferknochen, der die unteren Zähne trägt.",TEST (optional),reviewer
+ALT50,head and neck,Parotid_L,DE,C3 sentence,"Segmentiere die linke Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des linken Ohres.","Segmentiere die linke Glandula parotidea, die große Speicheldrüse vor und unterhalb des linken Ohres.",TEST (optional),reviewer
+ALT51,head and neck,Parotid_R,DE,C3 sentence,"Segmentiere die rechte Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des rechten Ohres.","Segmentiere die rechte Glandula parotidea, die große Speicheldrüse vor und unterhalb des rechten Ohres.",TEST (optional),reviewer
+ALT53,pelvis,PenileBulb,ES,C3 sentence,"Segmenta el bulbo del pene, el extremo posterior ensanchado del cuerpo esponjoso en la raíz del pene, situado en la línea media justo por debajo del suelo pélvico.","Segmenta el bulbo peneano, el extremo posterior ensanchado del cuerpo esponjoso en la raíz del pene, situado en la línea media justo por debajo del suelo pélvico.",TEST (low priority),study team
+ALT54,head and neck,Pituitary,ES,C3 sentence,"Segmenta la hipófisis, la pequeña glándula endocrina maestra situada en la silla turca, en la base del cerebro.","Segmenta la hipófisis, la pequeña glándula endocrina principal situada en el interior de la silla turca, en la base del cerebro.",TEST,study team
+ALT57,head and neck,SpinalCord,DE,C2 name,Rückenmark,Myelon,TEST,reviewer
+ALT58,head and neck,Parotid_L,DE,C2 name,linke Ohrspeicheldrüse,linke Parotis,TEST,reviewer
+ALT59,head and neck,Parotid_R,DE,C2 name,rechte Ohrspeicheldrüse,rechte Parotis,TEST,reviewer
+ALT60,head and neck,Glnd_Submand_L,DE,C2 name,linke Unterkieferspeicheldrüse,linke Glandula submandibularis,TEST,reviewer
+ALT61,head and neck,Glnd_Submand_R,DE,C2 name,rechte Unterkieferspeicheldrüse,rechte Glandula submandibularis,TEST,reviewer
+ALT62,head and neck,OpticChiasm,DE,C2 name,Sehnervenkreuzung,Chiasma,TEST,reviewer
+ALT63,head and neck,Cochlea_L,DE,C2 name,linke Hörschnecke,linke Cochlea,TEST,reviewer
+ALT64,head and neck,Cochlea_R,DE,C2 name,rechte Hörschnecke,rechte Cochlea,TEST,reviewer
+ALT65,head and neck,SpinalCord,DE,C3 sentence,"Segmentiere das Rückenmark, das Nervengewebe, das im knöchernen Wirbelkanal vom Hirnstamm abwärts verläuft.","Segmentiere das Myelon, das Nervengewebe, das im knöchernen Wirbelkanal vom Hirnstamm abwärts verläuft.",TEST,study team
+ALT66,head and neck,Parotid_L,DE,C3 sentence,"Segmentiere die linke Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des linken Ohres.","Segmentiere die linke Parotis, die große Speicheldrüse vor und unterhalb des linken Ohres.",TEST,study team
+ALT67,head and neck,Parotid_R,DE,C3 sentence,"Segmentiere die rechte Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des rechten Ohres.","Segmentiere die rechte Parotis, die große Speicheldrüse vor und unterhalb des rechten Ohres.",TEST,study team
+ALT68,head and neck,Glnd_Submand_L,DE,C3 sentence,"Segmentiere die linke Unterkieferspeicheldrüse, die Speicheldrüse unterhalb der linken Seite des Unterkiefers.","Segmentiere die linke Glandula submandibularis, die Speicheldrüse unterhalb der linken Seite des Unterkiefers.",TEST,study team
+ALT69,head and neck,Glnd_Submand_R,DE,C3 sentence,"Segmentiere die rechte Unterkieferspeicheldrüse, die Speicheldrüse unterhalb der rechten Seite des Unterkiefers.","Segmentiere die rechte Glandula submandibularis, die Speicheldrüse unterhalb der rechten Seite des Unterkiefers.",TEST,study team
+ALT70,head and neck,OpticChiasm,DE,C3 sentence,"Segmentiere die Sehnervenkreuzung, an der sich die beiden Sehnerven oberhalb der Hirnanhangsdrüse an der Basis des Gehirns kreuzen.","Segmentiere das Chiasma, an dem sich die beiden Sehnerven oberhalb der Hirnanhangsdrüse an der Basis des Gehirns kreuzen.",TEST,study team
+ALT71,head and neck,Cochlea_L,DE,C3 sentence,"Segmentiere die linke Hörschnecke, den kleinen spiralförmigen Hohlraum des linken Innenohrs, der für das Hören zuständig ist.","Segmentiere die linke Cochlea, den kleinen spiralförmigen Hohlraum des linken Innenohrs, der für das Hören zuständig ist.",TEST,study team
+ALT72,head and neck,Cochlea_R,DE,C3 sentence,"Segmentiere die rechte Hörschnecke, den kleinen spiralförmigen Hohlraum des rechten Innenohrs, der für das Hören zuständig ist.","Segmentiere die rechte Cochlea, den kleinen spiralförmigen Hohlraum des rechten Innenohrs, der für das Hören zuständig ist.",TEST,study team
+ALT73,pelvis,Bag_Bowel,DE,C2 name,Darmsack,Darm,TEST (low priority),reviewer

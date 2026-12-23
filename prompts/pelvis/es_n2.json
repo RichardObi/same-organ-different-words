@@ -1,0 +1,53 @@
+{
+ "name": "Spanish prompts, pelvis (C2 = organ name, C3 = descriptive sentence)",
+ "code": "ES",
+ "language": "Spanish",
+ "levels": [
+  "C2",
+  "C3"
+ ],
+ "reference_level": "C2",
+ "union_levels": [],
+ "level_description": {
+  "C2": "canonical anatomical name",
+  "C3": "full descriptive sentence"
+ },
+ "prompts": {
+  "Bladder": {
+   "C2": "vejiga urinaria",
+   "C3": "Segmenta la vejiga urinaria, el órgano muscular hueco que almacena la orina, situado en la parte anterior de la pelvis, por detrás de la sínfisis del pubis."
+  },
+  "Rectum": {
+   "C2": "recto",
+   "C3": "Segmenta el recto, la última porción del intestino grueso, que se extiende desde el colon sigmoide hasta el canal anal por delante del sacro."
+  },
+  "Femur_Head_L": {
+   "C2": "cabeza femoral izquierda",
+   "C3": "Segmenta la cabeza femoral izquierda, el extremo superior redondeado del fémur izquierdo, que se aloja en el acetábulo izquierdo."
+  },
+  "Femur_Head_R": {
+   "C2": "cabeza femoral derecha",
+   "C3": "Segmenta la cabeza femoral derecha, el extremo superior redondeado del fémur derecho, que se aloja en el acetábulo derecho."
+  },
+  "PenileBulb": {
+   "C2": "bulbo del pene",
+   "C3": "Segmenta el bulbo del pene, el extremo posterior ensanchado del cuerpo esponjoso en la raíz del pene, situado en la línea media justo por debajo del suelo pélvico."
+  },
+  "Colon_Sigmoid": {
+   "C2": "colon sigmoide",
+   "C3": "Segmenta el colon sigmoide, la porción en forma de S del intestino grueso situada principalmente en la pelvis, entre el colon descendente y el recto."
+  },
+  "BowelBag": {
+   "C2": "bolsa intestinal",
+   "C3": "Segmenta la bolsa intestinal, el espacio de la parte inferior del abdomen y de la pelvis que contiene las asas del intestino delgado y del intestino grueso junto con la grasa situada entre ellas."
+  },
+  "Kidney_L": {
+   "C2": "riñón izquierdo",
+   "C3": "Segmenta el riñón izquierdo, el órgano que filtra la sangre y produce la orina, situado junto a la pared abdominal posterior, a la izquierda de la columna vertebral."
+  },
+  "Kidney_R": {
+   "C2": "riñón derecho",
+   "C3": "Segmenta el riñón derecho, el órgano que filtra la sangre y produce la orina, situado junto a la pared abdominal posterior, a la derecha de la columna vertebral."
+  }
+ }
+}

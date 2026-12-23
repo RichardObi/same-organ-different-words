@@ -1,0 +1,171 @@
+{
+ "name": "German prompts, head and neck (C2 = organ name, C3 = descriptive sentence, C1 = single word, not used in the study)",
+ "code": "DE",
+ "language": "German",
+ "levels": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "reference_level": "C2",
+ "union_levels": [
+  "C1"
+ ],
+ "level_description": {
+  "C1": "single word, no side",
+  "C2": "canonical anatomical name",
+  "C3": "full descriptive sentence"
+ },
+ "prompts": {
+  "Parotid_L": {
+   "C1": "Ohrspeicheldrüse",
+   "C2": "linke Ohrspeicheldrüse",
+   "C3": "Segmentiere die linke Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des linken Ohres."
+  },
+  "Parotid_R": {
+   "C1": "Ohrspeicheldrüse",
+   "C2": "rechte Ohrspeicheldrüse",
+   "C3": "Segmentiere die rechte Ohrspeicheldrüse, die große Speicheldrüse vor und unterhalb des rechten Ohres."
+  },
+  "Glnd_Submand_L": {
+   "C1": "Unterkieferspeicheldrüse",
+   "C2": "linke Unterkieferspeicheldrüse",
+   "C3": "Segmentiere die linke Unterkieferspeicheldrüse, die Speicheldrüse unterhalb der linken Seite des Unterkiefers."
+  },
+  "Glnd_Submand_R": {
+   "C1": "Unterkieferspeicheldrüse",
+   "C2": "rechte Unterkieferspeicheldrüse",
+   "C3": "Segmentiere die rechte Unterkieferspeicheldrüse, die Speicheldrüse unterhalb der rechten Seite des Unterkiefers."
+  },
+  "Glnd_Thyroid": {
+   "C1": "Schilddrüse",
+   "C2": "Schilddrüse",
+   "C3": "Segmentiere die Schilddrüse, die schmetterlingsförmige Hormondrüse, die im unteren vorderen Halsbereich die Luftröhre umgibt."
+  },
+  "Glnd_Lacrimal_L": {
+   "C1": "Tränendrüse",
+   "C2": "linke Tränendrüse",
+   "C3": "Segmentiere die linke Tränendrüse, die tränenbildende Drüse im oberen äußeren Teil der linken Augenhöhle oberhalb des Augapfels."
+  },
+  "Glnd_Lacrimal_R": {
+   "C1": "Tränendrüse",
+   "C2": "rechte Tränendrüse",
+   "C3": "Segmentiere die rechte Tränendrüse, die tränenbildende Drüse im oberen äußeren Teil der rechten Augenhöhle oberhalb des Augapfels."
+  },
+  "Eye_PL": {
+   "C1": "Auge",
+   "C2": "hinterer Abschnitt des linken Auges",
+   "C3": "Segmentiere den hinteren Abschnitt des linken Auges, einschließlich Lederhaut, Aderhaut und Netzhaut."
+  },
+  "Eye_PR": {
+   "C1": "Auge",
+   "C2": "hinterer Abschnitt des rechten Auges",
+   "C3": "Segmentiere den hinteren Abschnitt des rechten Auges, einschließlich Lederhaut, Aderhaut und Netzhaut."
+  },
+  "Eye_AL": {
+   "C1": "Auge",
+   "C2": "vorderer Abschnitt des linken Auges",
+   "C3": "Segmentiere den vorderen Abschnitt des linken Auges, bestehend aus Hornhaut, vorderer Augenkammer und Linse."
+  },
+  "Eye_AR": {
+   "C1": "Auge",
+   "C2": "vorderer Abschnitt des rechten Auges",
+   "C3": "Segmentiere den vorderen Abschnitt des rechten Auges, bestehend aus Hornhaut, vorderer Augenkammer und Linse."
+  },
+  "OpticNrv_L": {
+   "C1": "Sehnerv",
+   "C2": "linker Sehnerv",
+   "C3": "Segmentiere den linken Sehnerv, der vom hinteren Augapfel des linken Auges bis zur Sehnervenkreuzung verläuft."
+  },
+  "OpticNrv_R": {
+   "C1": "Sehnerv",
+   "C2": "rechter Sehnerv",
+   "C3": "Segmentiere den rechten Sehnerv, der vom hinteren Augapfel des rechten Auges bis zur Sehnervenkreuzung verläuft."
+  },
+  "Cochlea_L": {
+   "C1": "Hörschnecke",
+   "C2": "linke Hörschnecke",
+   "C3": "Segmentiere die linke Hörschnecke, den kleinen spiralförmigen Hohlraum des linken Innenohrs, der für das Hören zuständig ist."
+  },
+  "Cochlea_R": {
+   "C1": "Hörschnecke",
+   "C2": "rechte Hörschnecke",
+   "C3": "Segmentiere die rechte Hörschnecke, den kleinen spiralförmigen Hohlraum des rechten Innenohrs, der für das Hören zuständig ist."
+  },
+  "Brainstem": {
+   "C1": "Hirnstamm",
+   "C2": "Hirnstamm",
+   "C3": "Segmentiere den Hirnstamm, der die Großhirnhälften mit dem Rückenmark verbindet und Mittelhirn, Brücke und verlängertes Mark umfasst."
+  },
+  "SpinalCord": {
+   "C1": "Rückenmark",
+   "C2": "Rückenmark",
+   "C3": "Segmentiere das Rückenmark, das Nervengewebe, das im knöchernen Wirbelkanal vom Hirnstamm abwärts verläuft."
+  },
+  "Pituitary": {
+   "C1": "Hypophyse",
+   "C2": "Hirnanhangsdrüse",
+   "C3": "Segmentiere die Hirnanhangsdrüse, die kleine übergeordnete Hormondrüse im Türkensattel an der Basis des Gehirns."
+  },
+  "A_Carotid_L": {
+   "C1": "Halsschlagader",
+   "C2": "linke Halsschlagader",
+   "C3": "Segmentiere die linke Halsschlagader, die den linken Kopf- und Halsbereich mit Blut versorgt."
+  },
+  "A_Carotid_R": {
+   "C1": "Halsschlagader",
+   "C2": "rechte Halsschlagader",
+   "C3": "Segmentiere die rechte Halsschlagader, die den rechten Kopf- und Halsbereich mit Blut versorgt."
+  },
+  "Bone_Mandible": {
+   "C1": "Unterkiefer",
+   "C2": "Unterkiefer",
+   "C3": "Segmentiere den Unterkiefer, den hufeisenförmigen Kieferknochen, der die unteren Zähne trägt."
+  },
+  "Cavity_Oral": {
+   "C1": "Mund",
+   "C2": "Mundhöhle",
+   "C3": "Segmentiere die Mundhöhle, die vorne von den Lippen, seitlich von den Wangen und oben vom harten Gaumen begrenzt wird."
+  },
+  "BuccalMucosa": {
+   "C1": "Schleimhaut",
+   "C2": "Wangenschleimhaut",
+   "C3": "Segmentiere die Wangenschleimhaut, die Weichteilschicht, die die Innenseite der Wangen auskleidet."
+  },
+  "Lips": {
+   "C1": "Lippen",
+   "C2": "Lippen",
+   "C3": "Segmentiere die Lippen, die weichen muskulösen Gewebestrukturen, die den Eingang zur Mundhöhle bilden."
+  },
+  "Esophagus_S": {
+   "C1": "Speiseröhre",
+   "C2": "Speiseröhre",
+   "C3": "Segmentiere den Halsabschnitt der Speiseröhre, den Muskelschlauch hinter der Luftröhre und vor der Wirbelsäule."
+  },
+  "OpticChiasm": {
+   "C1": "Sehnervenkreuzung",
+   "C2": "Sehnervenkreuzung",
+   "C3": "Segmentiere die Sehnervenkreuzung, an der sich die beiden Sehnerven oberhalb der Hirnanhangsdrüse an der Basis des Gehirns kreuzen."
+  },
+  "Arytenoid": {
+   "C1": "Stellknorpel",
+   "C2": "Stellknorpel",
+   "C3": "Segmentiere die Stellknorpel, die kleinen paarigen Knorpel an der Rückseite des Kehlkopfes, die die Stimmlippen bewegen."
+  },
+  "Cricopharyngeus": {
+   "C1": "Speiseröhrenmund",
+   "C2": "oberer Speiseröhrenschließmuskel",
+   "C3": "Segmentiere den oberen Speiseröhrenschließmuskel, den muskulären Schließmuskel, an dem der Rachen in die obere Speiseröhre übergeht."
+  },
+  "Glottis": {
+   "C1": "Glottis",
+   "C2": "glottischer Kehlkopf",
+   "C3": "Segmentiere den glottischen Kehlkopf, den Teil des Kehlkopfes mit den echten Stimmlippen."
+  },
+  "Larynx_SG": {
+   "C1": "Kehlkopf",
+   "C2": "supraglottischer Kehlkopf",
+   "C3": "Segmentiere den supraglottischen Kehlkopf, den Teil des Kehlkopfes oberhalb der Stimmlippen einschließlich Kehldeckel und Taschenfalten."
+  }
+ }
+}

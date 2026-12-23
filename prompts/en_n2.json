@@ -1,0 +1,171 @@
+{
+ "name": "English prompts, head and neck (C2 = organ name, C3 = descriptive sentence, C1 = single word, not used in the study)",
+ "code": "EN",
+ "language": "English",
+ "levels": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "reference_level": "C2",
+ "union_levels": [
+  "C1"
+ ],
+ "level_description": {
+  "C1": "single word, no side",
+  "C2": "canonical anatomical name",
+  "C3": "full descriptive sentence"
+ },
+ "prompts": {
+  "Parotid_L": {
+   "C1": "parotid",
+   "C2": "left parotid gland",
+   "C3": "Segment the left parotid gland, the major salivary gland lying anterior and inferior to the left ear."
+  },
+  "Parotid_R": {
+   "C1": "parotid",
+   "C2": "right parotid gland",
+   "C3": "Segment the right parotid gland, the major salivary gland lying anterior and inferior to the right ear."
+  },
+  "Glnd_Submand_L": {
+   "C1": "submandibular",
+   "C2": "left submandibular gland",
+   "C3": "Segment the left submandibular gland, the salivary gland lying beneath the left side of the mandible."
+  },
+  "Glnd_Submand_R": {
+   "C1": "submandibular",
+   "C2": "right submandibular gland",
+   "C3": "Segment the right submandibular gland, the salivary gland lying beneath the right side of the mandible."
+  },
+  "Glnd_Thyroid": {
+   "C1": "thyroid",
+   "C2": "thyroid gland",
+   "C3": "Segment the thyroid gland, the butterfly-shaped endocrine gland wrapping around the trachea in the lower anterior neck."
+  },
+  "Glnd_Lacrimal_L": {
+   "C1": "lacrimal",
+   "C2": "left lacrimal gland",
+   "C3": "Segment the left lacrimal gland, the tear-producing gland sitting in the superolateral part of the left orbit above the eyeball."
+  },
+  "Glnd_Lacrimal_R": {
+   "C1": "lacrimal",
+   "C2": "right lacrimal gland",
+   "C3": "Segment the right lacrimal gland, the tear-producing gland sitting in the superolateral part of the right orbit above the eyeball."
+  },
+  "Eye_PL": {
+   "C1": "eye",
+   "C2": "left posterior eye",
+   "C3": "Segment the posterior compartment of the left eye, including the sclera, choroid, and retina."
+  },
+  "Eye_PR": {
+   "C1": "eye",
+   "C2": "right posterior eye",
+   "C3": "Segment the posterior compartment of the right eye, including the sclera, choroid, and retina."
+  },
+  "Eye_AL": {
+   "C1": "eye",
+   "C2": "left anterior eye",
+   "C3": "Segment the anterior segment of the left eye, comprising the cornea, anterior chamber, and lens."
+  },
+  "Eye_AR": {
+   "C1": "eye",
+   "C2": "right anterior eye",
+   "C3": "Segment the anterior segment of the right eye, comprising the cornea, anterior chamber, and lens."
+  },
+  "OpticNrv_L": {
+   "C1": "optic nerve",
+   "C2": "left optic nerve",
+   "C3": "Segment the left optic nerve, extending from the posterior globe of the left eye to the optic chiasm."
+  },
+  "OpticNrv_R": {
+   "C1": "optic nerve",
+   "C2": "right optic nerve",
+   "C3": "Segment the right optic nerve, extending from the posterior globe of the right eye to the optic chiasm."
+  },
+  "Cochlea_L": {
+   "C1": "cochlea",
+   "C2": "left cochlea",
+   "C3": "Segment the left cochlea, the small spiral cavity of the left inner ear responsible for hearing."
+  },
+  "Cochlea_R": {
+   "C1": "cochlea",
+   "C2": "right cochlea",
+   "C3": "Segment the right cochlea, the small spiral cavity of the right inner ear responsible for hearing."
+  },
+  "Brainstem": {
+   "C1": "brainstem",
+   "C2": "brainstem",
+   "C3": "Segment the brainstem, connecting the cerebral hemispheres to the spinal cord, comprising midbrain, pons, and medulla."
+  },
+  "SpinalCord": {
+   "C1": "cord",
+   "C2": "spinal cord",
+   "C3": "Segment the spinal cord, the neural tissue running inside the bony vertebral canal from the brainstem downward."
+  },
+  "Pituitary": {
+   "C1": "pituitary",
+   "C2": "pituitary gland",
+   "C3": "Segment the pituitary gland, the small master endocrine gland located within the sella turcica at the base of the brain."
+  },
+  "A_Carotid_L": {
+   "C1": "carotid",
+   "C2": "left carotid artery",
+   "C3": "Segment the left carotid artery, supplying blood to the left head and neck region."
+  },
+  "A_Carotid_R": {
+   "C1": "carotid",
+   "C2": "right carotid artery",
+   "C3": "Segment the right carotid artery, supplying blood to the right head and neck region."
+  },
+  "Bone_Mandible": {
+   "C1": "mandible",
+   "C2": "mandible",
+   "C3": "Segment the mandible, the horseshoe-shaped lower jaw bone bearing the lower teeth."
+  },
+  "Cavity_Oral": {
+   "C1": "mouth",
+   "C2": "oral cavity",
+   "C3": "Segment the oral cavity, bounded by lips anteriorly, cheeks laterally, and hard palate superiorly."
+  },
+  "BuccalMucosa": {
+   "C1": "mucosa",
+   "C2": "buccal mucosa",
+   "C3": "Segment the buccal mucosa, the soft-tissue layer lining the inner surface of the cheeks."
+  },
+  "Lips": {
+   "C1": "lips",
+   "C2": "lips",
+   "C3": "Segment the lips, the soft muscular tissue structures forming the entrance to the oral cavity."
+  },
+  "Esophagus_S": {
+   "C1": "oesophagus",
+   "C2": "esophagus",
+   "C3": "Segment the cervical esophagus, the muscular tube lying posterior to the trachea and anterior to the spine."
+  },
+  "OpticChiasm": {
+   "C1": "chiasm",
+   "C2": "optic chiasm",
+   "C3": "Segment the optic chiasm, where the two optic nerves cross above the pituitary gland at the base of the brain."
+  },
+  "Arytenoid": {
+   "C1": "arytenoid",
+   "C2": "Arytenoids",
+   "C3": "Segment the arytenoids, the small paired cartilages at the back of the larynx that move the vocal cords."
+  },
+  "Cricopharyngeus": {
+   "C1": "cricopharyngeus",
+   "C2": "Cricopharyngeal inlet",
+   "C3": "Segment the cricopharyngeal inlet, the muscular sphincter where the pharynx joins the upper esophagus."
+  },
+  "Glottis": {
+   "C1": "glottis",
+   "C2": "Glottic larynx",
+   "C3": "Segment the glottic larynx, the part of the larynx containing the true vocal cords."
+  },
+  "Larynx_SG": {
+   "C1": "larynx",
+   "C2": "supraglottic larynx",
+   "C3": "Segment the supraglottic larynx, the part of the larynx above the vocal cords including the epiglottis and false cords."
+  }
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "name": "Spanish prompts, head and neck (C2 = organ name, C3 = descriptive sentence)",
+ "code": "ES",
+ "language": "Spanish",
+ "levels": [
+  "C2",
+  "C3"
+ ],
+ "reference_level": "C2",
+ "union_levels": [],
+ "level_description": {
+  "C2": "canonical anatomical name",
+  "C3": "full descriptive sentence"
+ },
+ "prompts": {
+  "Parotid_L": {
+   "C2": "glándula parótida izquierda",
+   "C3": "Segmenta la glándula parótida izquierda, la glándula salival mayor situada por delante y por debajo de la oreja izquierda."
+  },
+  "Parotid_R": {
+   "C2": "glándula parótida derecha",
+   "C3": "Segmenta la glándula parótida derecha, la glándula salival mayor situada por delante y por debajo de la oreja derecha."
+  },
+  "Glnd_Submand_L": {
+   "C2": "glándula submandibular izquierda",
+   "C3": "Segmenta la glándula submandibular izquierda, la glándula salival situada bajo el lado izquierdo de la mandíbula."
+  },
+  "Glnd_Submand_R": {
+   "C2": "glándula submandibular derecha",
+   "C3": "Segmenta la glándula submandibular derecha, la glándula salival situada bajo el lado derecho de la mandíbula."
+  },
+  "Glnd_Thyroid": {
+   "C2": "glándula tiroides",
+   "C3": "Segmenta la glándula tiroides, la glándula endocrina en forma de mariposa que rodea la tráquea en la parte anterior e inferior del cuello."
+  },
+  "Glnd_Lacrimal_L": {
+   "C2": "glándula lagrimal izquierda",
+   "C3": "Segmenta la glándula lagrimal izquierda, la glándula productora de lágrimas situada en la parte superolateral de la órbita izquierda, por encima del globo ocular."
+  },
+  "Glnd_Lacrimal_R": {
+   "C2": "glándula lagrimal derecha",
+   "C3": "Segmenta la glándula lagrimal derecha, la glándula productora de lágrimas situada en la parte superolateral de la órbita derecha, por encima del globo ocular."
+  },
+  "Eye_PL": {
+   "C2": "segmento posterior del ojo izquierdo",
+   "C3": "Segmenta el compartimento posterior del ojo izquierdo, que incluye la esclerótica, la coroides y la retina."
+  },
+  "Eye_PR": {
+   "C2": "segmento posterior del ojo derecho",
+   "C3": "Segmenta el compartimento posterior del ojo derecho, que incluye la esclerótica, la coroides y la retina."
+  },
+  "Eye_AL": {
+   "C2": "segmento anterior del ojo izquierdo",
+   "C3": "Segmenta el segmento anterior del ojo izquierdo, que comprende la córnea, la cámara anterior y el cristalino."
+  },
+  "Eye_AR": {
+   "C2": "segmento anterior del ojo derecho",
+   "C3": "Segmenta el segmento anterior del ojo derecho, que comprende la córnea, la cámara anterior y el cristalino."
+  },
+  "OpticNrv_L": {
+   "C2": "nervio óptico izquierdo",
+   "C3": "Segmenta el nervio óptico izquierdo, que se extiende desde la parte posterior del globo ocular izquierdo hasta el quiasma óptico."
+  },
+  "OpticNrv_R": {
+   "C2": "nervio óptico derecho",
+   "C3": "Segmenta el nervio óptico derecho, que se extiende desde la parte posterior del globo ocular derecho hasta el quiasma óptico."
+  },
+  "Cochlea_L": {
+   "C2": "cóclea izquierda",
+   "C3": "Segmenta la cóclea izquierda, la pequeña cavidad en espiral del oído interno izquierdo responsable de la audición."
+  },
+  "Cochlea_R": {
+   "C2": "cóclea derecha",
+   "C3": "Segmenta la cóclea derecha, la pequeña cavidad en espiral del oído interno derecho responsable de la audición."
+  },
+  "Brainstem": {
+   "C2": "tronco del encéfalo",
+   "C3": "Segmenta el tronco del encéfalo, que conecta los hemisferios cerebrales con la médula espinal y comprende el mesencéfalo, la protuberancia y el bulbo raquídeo."
+  },
+  "SpinalCord": {
+   "C2": "médula espinal",
+   "C3": "Segmenta la médula espinal, el tejido nervioso que discurre dentro del conducto vertebral desde el tronco del encéfalo hacia abajo."
+  },
+  "Pituitary": {
+   "C2": "hipófisis",
+   "C3": "Segmenta la hipófisis, la pequeña glándula endocrina maestra situada en la silla turca, en la base del cerebro."
+  },
+  "A_Carotid_L": {
+   "C2": "arteria carótida izquierda",
+   "C3": "Segmenta la arteria carótida izquierda, que irriga la región izquierda de la cabeza y el cuello."
+  },
+  "A_Carotid_R": {
+   "C2": "arteria carótida derecha",
+   "C3": "Segmenta la arteria carótida derecha, que irriga la región derecha de la cabeza y el cuello."
+  },
+  "Bone_Mandible": {
+   "C2": "mandíbula",
+   "C3": "Segmenta la mandíbula, el hueso en forma de herradura que aloja los dientes inferiores."
+  },
+  "Cavity_Oral": {
+   "C2": "cavidad oral",
+   "C3": "Segmenta la cavidad oral, delimitada anteriormente por los labios, lateralmente por las mejillas y superiormente por el paladar duro."
+  },
+  "BuccalMucosa": {
+   "C2": "mucosa yugal",
+   "C3": "Segmenta la mucosa yugal, la capa de tejido blando que recubre la cara interna de las mejillas."
+  },
+  "Lips": {
+   "C2": "labios",
+   "C3": "Segmenta los labios, las estructuras musculares y de partes blandas que forman la entrada a la cavidad oral."
+  },
+  "Esophagus_S": {
+   "C2": "esófago",
+   "C3": "Segmenta el esófago cervical, el tubo muscular situado por detrás de la tráquea y por delante de la columna vertebral."
+  },
+  "OpticChiasm": {
+   "C2": "quiasma óptico",
+   "C3": "Segmenta el quiasma óptico, donde los dos nervios ópticos se cruzan por encima de la hipófisis en la base del cerebro."
+  },
+  "Arytenoid": {
+   "C2": "cartílagos aritenoides",
+   "C3": "Segmenta los cartílagos aritenoides, los pequeños cartílagos pares de la parte posterior de la laringe que mueven las cuerdas vocales."
+  },
+  "Cricopharyngeus": {
+   "C2": "esfínter esofágico superior",
+   "C3": "Segmenta el esfínter esofágico superior, la zona muscular donde la faringe se continúa con la parte superior del esófago."
+  },
+  "Glottis": {
+   "C2": "laringe glótica",
+   "C3": "Segmenta la laringe glótica, la parte de la laringe que contiene las cuerdas vocales verdaderas."
+  },
+  "Larynx_SG": {
+   "C2": "laringe supraglótica",
+   "C3": "Segmenta la laringe supraglótica, la parte de la laringe situada por encima de las cuerdas vocales, que incluye la epiglotis y las bandas ventriculares."
+  }
+ }
+}

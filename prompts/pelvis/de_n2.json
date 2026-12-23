@@ -1,0 +1,53 @@
+{
+ "name": "German prompts, pelvis (C2 = organ name, C3 = descriptive sentence)",
+ "code": "DE",
+ "language": "German",
+ "levels": [
+  "C2",
+  "C3"
+ ],
+ "reference_level": "C2",
+ "union_levels": [],
+ "level_description": {
+  "C2": "canonical anatomical name",
+  "C3": "full descriptive sentence"
+ },
+ "prompts": {
+  "Bladder": {
+   "C2": "Harnblase",
+   "C3": "Segmentiere die Harnblase, das muskuläre Hohlorgan, das den Urin speichert und im vorderen Beckenbereich hinter der Schambeinfuge liegt."
+  },
+  "Rectum": {
+   "C2": "Mastdarm",
+   "C3": "Segmentiere den Mastdarm, den letzten Abschnitt des Dickdarms, der vor dem Kreuzbein vom Sigmadarm bis zum Analkanal verläuft."
+  },
+  "Femur_Head_L": {
+   "C2": "linker Hüftkopf",
+   "C3": "Segmentiere den linken Hüftkopf, das abgerundete obere Ende des linken Oberschenkelknochens, das in der linken Hüftpfanne sitzt."
+  },
+  "Femur_Head_R": {
+   "C2": "rechter Hüftkopf",
+   "C3": "Segmentiere den rechten Hüftkopf, das abgerundete obere Ende des rechten Oberschenkelknochens, das in der rechten Hüftpfanne sitzt."
+  },
+  "PenileBulb": {
+   "C2": "Bulbus penis",
+   "C3": "Segmentiere den Bulbus penis, das verdickte hintere Ende des Harnröhrenschwellkörpers an der Peniswurzel, das in der Mittellinie direkt unterhalb des Beckenbodens liegt."
+  },
+  "Colon_Sigmoid": {
+   "C2": "Sigmadarm",
+   "C3": "Segmentiere den Sigmadarm, den überwiegend im Becken gelegenen S-förmigen Abschnitt des Dickdarms zwischen dem absteigenden Dickdarm und dem Mastdarm."
+  },
+  "BowelBag": {
+   "C2": "Darmsack",
+   "C3": "Segmentiere den Darmsack, den Raum im Unterbauch und im Becken, der die Dünn- und Dickdarmschlingen zusammen mit dem Fettgewebe zwischen ihnen enthält."
+  },
+  "Kidney_L": {
+   "C2": "linke Niere",
+   "C3": "Segmentiere die linke Niere, das Organ, welches das Blut filtert, Urin bildet und an der hinteren Bauchwand links neben der Wirbelsäule liegt."
+  },
+  "Kidney_R": {
+   "C2": "rechte Niere",
+   "C3": "Segmentiere die rechte Niere, das Organ, welches das Blut filtert, Urin bildet und an der hinteren Bauchwand rechts neben der Wirbelsäule liegt."
+  }
+ }
+}

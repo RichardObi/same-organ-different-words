@@ -1,0 +1,7 @@
+cohort,metric,contours,rho_contours,cells,rho_cells
+tum,sdice,28125,0.719,126,0.663
+tum,rel,28125,-0.486,126,-0.555
+hanseg,sdice,5283,0.688,126,0.657
+hanseg,rel,5283,-0.698,126,-0.643
+tum_pelvis,sdice,17496,0.982,81,0.992
+tum_pelvis,rel,17496,-0.882,81,-0.925
